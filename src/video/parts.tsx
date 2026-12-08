@@ -54,17 +54,18 @@ export const Header: React.FC<{ title: string; color: string; icon: string }> = 
 };
 
 export type FloorName = "none" | "grey" | "desk" | "counter" | "orange_room" | "pavement";
+type Floor = { top: number; fill: string; line: number; front?: string; baseboard?: string; baseboardHeight?: number };
 
 // Flat stage with optional floor band (style-bible §1.2), following the camera.
 export const Stage: React.FC<{ floor?: FloorName; color?: string; cam: Rect }> = ({ floor = "none", color, cam }) => {
-  const f = floor !== "none" ? (style.floors as any)[floor] : null;
+  const f: Floor | null = floor !== "none" ? style.floors[floor] : null;
   const k = W / cam.w;
   const Y = (y: number) => (y - cam.y) * k;
   return (
     <AbsoluteFill style={{ background: color ?? style.colors.stage }}>
       {f && (
         <>
-          {f.baseboard && <div style={{ position: "absolute", left: 0, right: 0, top: Y(f.top * H - f.baseboardHeight * H), height: f.baseboardHeight * H * k, background: f.baseboard, borderTop: `${6 * k}px solid ${INK}` }} />}
+          {f.baseboard && f.baseboardHeight != null && <div style={{ position: "absolute", left: 0, right: 0, top: Y(f.top * H - f.baseboardHeight * H), height: f.baseboardHeight * H * k, background: f.baseboard, borderTop: `${6 * k}px solid ${INK}` }} />}
           <div style={{ position: "absolute", left: 0, right: 0, top: Y(f.top * H), bottom: 0, background: f.fill, borderTop: `${f.line * k}px solid ${INK}` }} />
           {f.front && <div style={{ position: "absolute", left: 0, right: 0, top: Y(f.top * H + 70), bottom: 0, background: f.front, borderTop: `${6 * k}px solid ${INK}` }} />}
         </>

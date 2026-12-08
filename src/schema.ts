@@ -18,7 +18,7 @@ export const Enter = z.enum(["pop", "slide_left", "slide_right", "slide_up", "dr
 export const FxType = z.enum(["sweat", "motion", "sparkle", "steam", "shake", "zzz", "hearts", "question", "exclaim", "anger", "dizzy"]);
 
 const Room = z.string().refine(
-  (r) => roomNames.includes(r.split("@")[0]) && (!r.includes("@") || (ROOMS as any)[r.split("@")[0]].variants?.includes(r.split("@")[1])),
+  (r) => roomNames.includes(r.split("@")[0]) && (!r.includes("@") || ROOMS[r.split("@")[0]].variants?.includes(r.split("@")[1])),
   { message: `room must be one of ${roomNames.join(", ")}, optionally "@<variant>" (e.g. "kitchen@night") where that variant exists` },
 );
 

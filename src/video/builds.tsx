@@ -16,7 +16,7 @@ const TEAL = "#2FB39A", GREEN = "#5CC46A", AMBER = "#F2A900", PANEL = "#FFF7E0",
 const popT = (d: number) => interpolate(d, [0, 4, 7], [0, 1.15, 1], clamp);
 const ease = (d: number, n: number) => interpolate(d, [0, n], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
 
-type P = { b: any; w: number; h: number; step: number; since: number; frame: number; qa: boolean };
+type P<K extends BuildT["kind"] = BuildT["kind"]> = { b: Extract<BuildT, { kind: K }> & { maxStep: number }; w: number; h: number; step: number; since: number; frame: number; qa: boolean };
 
 const Label: React.FC<{ x: number; y: number; text: string; size?: number; color?: string; anchor?: "middle" | "start" | "end"; weight?: number; s?: number }> = ({ x, y, text, size = TEXT.buildLabel, color = INK, anchor = "middle", weight = 700, s = 1 }) => (
   <text x={x} y={y} fontFamily={VIDEO_FONT} fontWeight={weight} fontSize={size} fill={color} textAnchor={anchor} dominantBaseline="middle" transform={s !== 1 ? `translate(${x} ${y}) scale(${s}) translate(${-x} ${-y})` : undefined}>{text}</text>
@@ -28,7 +28,7 @@ const PropImg: React.FC<{ name: string; variant?: string; cx: number; cy: number
 const age = (p: P, k: number) => (p.step > k ? 999 : p.step === k ? p.since : -1);
 
 // ---------------------------------------------------------------- clock / calendar
-const Clock: React.FC<P> = (p) => {
+const Clock: React.FC<P<"clock">> = (p) => {
   const { b, w, h } = p;
   const r = Math.min(w, h) * 0.4, cx = w / 2, cy = h * 0.44;
   const a1 = age(p, 1), a2 = age(p, 2), a3 = age(p, 3);
@@ -65,7 +65,7 @@ const Clock: React.FC<P> = (p) => {
 };
 
 // ---------------------------------------------------------------- timeline
-const Timeline: React.FC<P> = (p) => {
+const Timeline: React.FC<P<"timeline">> = (p) => {
   const { b, w, h } = p;
   const x0 = w * 0.06, x1 = w * 0.94, y = h * 0.55;
   const X = (v: number) => x0 + ((v - b.min) / (b.max - b.min)) * (x1 - x0);
@@ -73,7 +73,7 @@ const Timeline: React.FC<P> = (p) => {
   if (a1 < 0) return null;
   const draw = ease(a1, 10);
   const n = b.marks.length;
-  const zone = (z: any, k: number) => {
+  const zone = (z: P<"timeline">["b"]["zone"], k: number) => {
     const a = age(p, k);
     if (!z || a < 0) return null;
     const grow = ease(a, 10);
@@ -92,7 +92,7 @@ const Timeline: React.FC<P> = (p) => {
       {zone(b.zone2, n + 3)}
       <line x1={x0} y1={y} x2={x0 + (x1 - x0) * draw} y2={y} stroke={INK} strokeWidth={SW * 1.5} strokeLinecap="round" />
       {draw >= 1 && <path d={`M${x1 - 26},${y - 20} L${x1 + 6},${y} L${x1 - 26},${y + 20}`} fill="none" stroke={INK} strokeWidth={SW * 1.5} strokeLinecap="round" strokeLinejoin="round" />}
-      {b.marks.map((m: any, i: number) => {
+      {b.marks.map((m, i) => {
         const a = age(p, i + 2);
         if (a < 0) return null;
         const s = popT(a);
@@ -108,7 +108,7 @@ const Timeline: React.FC<P> = (p) => {
 };
 
 // ---------------------------------------------------------------- meter
-const Meter: React.FC<P> = (p) => {
+const Meter: React.FC<P<"meter">> = (p) => {
   const { b, w, h } = p;
   const a1 = age(p, 1);
   if (a1 < 0) return null;
@@ -158,7 +158,8 @@ const Meter: React.FC<P> = (p) => {
 };
 
 // ---------------------------------------------------------------- compare (split panels or a balance scale)
-const SideArt: React.FC<{ side: any; cx: number; cy: number; d: number; frame: number }> = ({ side, cx, cy, d }) => {
+type SideT = P<"compare">["b"]["left"];
+const SideArt: React.FC<{ side: SideT; cx: number; cy: number; d: number; frame: number }> = ({ side, cx, cy, d }) => {
   if (side.nib) {
     const px = d / 570;
     const size = VIEWBOX.w * px;
@@ -171,7 +172,7 @@ const SideArt: React.FC<{ side: any; cx: number; cy: number; d: number; frame: n
   if (side.prop) return <PropImg name={side.prop} variant={side.variant} cx={cx} cy={cy} d={d * 0.8} />;
   return null;
 };
-const Compare: React.FC<P> = (p) => {
+const Compare: React.FC<P<"compare">> = (p) => {
   const { b, w, h, frame } = p;
   const a1 = age(p, 1), a2 = age(p, 2), a3 = age(p, 3);
   if (b.variant === "scale") {
@@ -181,7 +182,7 @@ const Compare: React.FC<P> = (p) => {
     const tilt = a2 < 0 ? -12 * ease(Math.max(0, a1 - 6), 14) : -12 + (final + 12) * ease(a2, 16);
     const L = w * 0.36;
     const panAt = (side: -1 | 1) => { const t = (tilt * Math.PI) / 180; return { x: cx + side * L * Math.cos(t), y: py + side * L * Math.sin(t) }; };
-    const pan = (side: -1 | 1, s: any, a: number) => {
+    const pan = (side: -1 | 1, s: SideT, a: number) => {
       if (a < 0) return null;
       const q = panAt(side);
       return (
@@ -207,7 +208,7 @@ const Compare: React.FC<P> = (p) => {
     );
   }
   const pw = w * 0.42, ph = h * 0.86, py = h * 0.04;
-  const panel = (x: number, s: any, a: number) => {
+  const panel = (x: number, s: SideT, a: number) => {
     if (a < 0) return null;
     const cx = x + pw / 2;
     return (
@@ -243,17 +244,17 @@ const Compare: React.FC<P> = (p) => {
 };
 
 // ---------------------------------------------------------------- bars
-const Bars: React.FC<P> = (p) => {
+const Bars: React.FC<P<"bars">> = (p) => {
   const { b, w, h } = p;
   const n = b.bars.length;
-  const max = Math.max(...b.bars.map((x: any) => x.value));
+  const max = Math.max(...b.bars.map((x) => x.value));
   const base = h * 0.78, top = h * 0.12, slot = (w * 0.9) / n, bw = slot * 0.56;
   if (age(p, 1) < 0) return null;
   const cols = [TEAL, "#E8231A", AMBER, "#2F6FDE", "#7E57C2"];
   return (
     <g>
       <line x1={w * 0.04} x2={w * 0.96} y1={base} y2={base} stroke={INK} strokeWidth={SW * 1.4} strokeLinecap="round" />
-      {b.bars.map((bar: any, i: number) => {
+      {b.bars.map((bar, i) => {
         const a = age(p, i + 1);
         if (a < 0) return null;
         const g = ease(a, 14);
@@ -272,16 +273,16 @@ const Bars: React.FC<P> = (p) => {
 };
 
 // ---------------------------------------------------------------- steps (row or cycle)
-const Steps: React.FC<P> = (p) => {
+const Steps: React.FC<P<"steps">> = (p) => {
   const { b, w, h } = p;
   const n = b.items.length;
   const pts = b.variant === "cycle"
-    ? b.items.map((_: any, i: number) => { const t = -Math.PI / 2 + (i / n) * 2 * Math.PI; return { x: w / 2 + Math.cos(t) * w * 0.3, y: h * 0.4 + Math.sin(t) * h * 0.26 }; }) // the bottom node's label stays inside the card
-    : b.items.map((_: any, i: number) => ({ x: w * (0.1 + (0.8 * i) / Math.max(1, n - 1)), y: h * 0.4 }));
+    ? b.items.map((_, i) => { const t = -Math.PI / 2 + (i / n) * 2 * Math.PI; return { x: w / 2 + Math.cos(t) * w * 0.3, y: h * 0.4 + Math.sin(t) * h * 0.26 }; }) // the bottom node's label stays inside the card
+    : b.items.map((_, i) => ({ x: w * (0.1 + (0.8 * i) / Math.max(1, n - 1)), y: h * 0.4 }));
   const d = b.variant === "cycle" ? h * 0.26 : Math.min(h * 0.5, (w / n) * 0.62);
   return (
     <g>
-      {b.items.map((it: any, i: number) => {
+      {b.items.map((it, i) => {
         const a = age(p, i + 1);
         if (a < 0) return null;
         const s = popT(a);
@@ -317,7 +318,7 @@ const Steps: React.FC<P> = (p) => {
 };
 
 // ---------------------------------------------------------------- crowd ("most people")
-const Crowd: React.FC<P> = (p) => {
+const Crowd: React.FC<P<"crowd">> = (p) => {
   const { b, w, h, frame } = p;
   const a1 = age(p, 1), a2 = age(p, 2), a3 = age(p, 3);
   if (a1 < 0) return null;
@@ -352,7 +353,7 @@ const Crowd: React.FC<P> = (p) => {
 };
 
 // ---------------------------------------------------------------- cutaway (labelled callouts, particles piling up)
-const Cutaway: React.FC<P> = (p) => {
+const Cutaway: React.FC<P<"cutaway">> = (p) => {
   const { b, w, h, frame, qa } = p;
   const a1 = age(p, 1);
   if (a1 < 0) return null;
@@ -360,7 +361,7 @@ const Cutaway: React.FC<P> = (p) => {
   const cx = w / 2, cy = h * 0.5;
   const n = b.callouts.length;
   const els: React.ReactNode[] = [];
-  b.callouts.forEach((c: any, i: number) => {
+  b.callouts.forEach((c, i) => {
     const a = age(p, i + 2);
     if (a < 0) return;
     const ax = cx + c.at[0] * d * 0.5, ay = cy + c.at[1] * d * 0.5;
@@ -401,13 +402,13 @@ const Cutaway: React.FC<P> = (p) => {
   );
 };
 
-const KINDS: Record<string, React.FC<P>> = { clock: Clock, timeline: Timeline, meter: Meter, compare: Compare, bars: Bars, steps: Steps, crowd: Crowd, cutaway: Cutaway };
+const KINDS: { [K in BuildT["kind"]]: React.FC<P<K>> } = { clock: Clock, timeline: Timeline, meter: Meter, compare: Compare, bars: Bars, steps: Steps, crowd: Crowd, cutaway: Cutaway };
 
 // panel: over a detailed room the diagram gets a cream card behind it, so it never camouflages into the art
 export const BuildView: React.FC<{ b: BuildT; cam: Rect; step: number; since: number; frame: number; qa: boolean; maxStep: number; panel?: boolean }> = ({ b, cam, step, since, frame, qa, maxStep, panel }) => {
   const box = buildBox(b);
   const r = toScreen(cam, box);
-  const K = KINDS[b.kind];
+  const K = KINDS[b.kind] as React.FC<P>;
   const pad = 36;
   return (
     <svg style={{ position: "absolute", left: r.x, top: r.y, width: r.w, height: r.h, overflow: "visible" }} viewBox={`0 0 ${box.w} ${box.h}`}>

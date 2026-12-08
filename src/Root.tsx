@@ -1,6 +1,7 @@
 import React from "react";
 import { Composition, Still } from "remotion";
 import sample from "../videos/sleep-sample/video.json";
+import type { VideoT } from "./schema";
 import { MainVideo, Thumbnail, calculateStillMetadata, calculateVideoMetadata } from "./video/Main";
 import "./video/theme";
 
@@ -9,14 +10,14 @@ export const RemotionRoot: React.FC = () => (
   <>
     <Composition
       id="Video"
-      component={MainVideo as React.FC<any>}
+      component={MainVideo}
       durationInFrames={300}
       fps={30}
       width={1920}
       height={1080}
-      defaultProps={sample as any}
+      defaultProps={sample as VideoT}
       calculateMetadata={calculateVideoMetadata}
     />
-    <Still id="Thumbnail" component={Thumbnail as React.FC<any>} width={1280} height={720} defaultProps={sample as any} calculateMetadata={calculateStillMetadata} />
+    <Still id="Thumbnail" component={Thumbnail} width={1280} height={720} defaultProps={sample as VideoT} calculateMetadata={calculateStillMetadata} />
   </>
 );

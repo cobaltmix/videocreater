@@ -131,7 +131,7 @@ export function resolveShot(s: ShotT, frames: number, fps = FPS) {
       if (b.nib.hold) kinds.push("hold");
       if (b.nib.flip != null && b.nib.flip !== cur.nib.flip) { nn.poseAt = frame; kinds.push("pose"); }
       if (b.nib.hidden != null && b.nib.hidden !== cur.nib.hidden) kinds.push("pose");
-      delete (nn as any).move;
+      delete nn.move;
       n.nib = nn;
     } else if (b.nib && !cur.nib) {
       n.nib = { framing: "full", ...b.nib, poseAt: frame } as NibState;

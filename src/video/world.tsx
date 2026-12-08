@@ -17,7 +17,7 @@ export const hash = (s: string) => { let h = 2166136261; for (const c of s) h = 
 export const RoomPlate: React.FC<{ s: ShotT; cam: Rect; layer: "bg" | "fg" }> = ({ s, cam, layer }) => {
   if (s.set.kind !== "room") return null;
   const { room, variant } = parseRoom(s.set.room);
-  if (layer === "fg" && (ROOMS as any)[room]?.abstract) return null;
+  if (layer === "fg" && ROOMS[room]?.abstract) return null;
   const k = W / cam.w;
   return <Img src={assetUrl(idFor({ kind: "bg", room, variant, layer }))} style={{ position: "absolute", left: -cam.x * k, top: -cam.y * k, width: W * k, height: H * k }} />;
 };
@@ -147,7 +147,7 @@ const star4 = (x: number, y: number, s: number) => `M${x},${y - s} Q${x + s * 0.
 const heart = (x: number, y: number, s: number) => `M${x},${y + s * 0.9} C${x - s * 1.4},${y} ${x - s},${y - s} ${x},${y - s * 0.35} C${x + s},${y - s} ${x + s * 1.4},${y} ${x},${y + s * 0.9}Z`;
 const zed = (x: number, y: number, s: number) => `M${x - s},${y - s} H${x + s} L${x - s},${y + s} H${x + s}`;
 
-export const FxLayer: React.FC<{ fx: FxState[]; s: ShotT; cam: Rect; nib: NibState | null; props: PropState[]; frame: number; fps: number; qa: boolean; x?: number; facing: number }> = ({ fx, s, cam, nib, props, frame, fps, qa, x, facing }) => {
+export const FxLayer: React.FC<{ fx: FxState[]; s: ShotT; cam: Rect; nib: NibState | null; props: PropState[]; frame: number; fps: number; qa: boolean; x?: number; facing: number }> = ({ fx, s, cam, nib, props, frame, qa, x, facing }) => {
   const els: React.ReactNode[] = [];
   fx.forEach((f, i) => {
     const age = frame - f.at;

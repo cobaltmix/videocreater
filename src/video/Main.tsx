@@ -17,20 +17,20 @@ async function checkAssets(video: VideoT) {
   if (!res.ok) throw new Error("assets/library/index.json not found. Run: npm run art -- prepare <video.json>");
   const idx = await res.json();
   const bad = assetRequests(video)
-    .map((r: any) => idFor(r))
+    .map((r) => idFor(r))
     .filter((id: string) => idx.assets[id]?.status !== "approved" && !(video.qa && video.draft && idx.assets[id]))
     .map((id: string) => `  - ${id}: ${idx.assets[id]?.status ?? "missing"}`);
   if (bad.length) throw new Error(`Video "${video.id}" uses ${bad.length} asset(s) that are not approved:\n${bad.join("\n")}\nRun: npm run art -- prepare videos/${video.id}/video.json, then the asset-reviewer subagent.`);
 }
 
-export const calculateVideoMetadata: CalculateMetadataFunction<any> = async ({ props }) => {
+export const calculateVideoMetadata: CalculateMetadataFunction<VideoT> = async ({ props }) => {
   const video = parseVideo(props);
   await checkAssets(video);
   const tl = buildTimeline(video, style.canvas.fps);
   return { durationInFrames: tl.totalFrames, props: video };
 };
 
-export const calculateStillMetadata: CalculateMetadataFunction<any> = async ({ props }) => {
+export const calculateStillMetadata: CalculateMetadataFunction<VideoT> = async ({ props }) => {
   const video = parseVideo(props);
   await checkAssets(video);
   return { props: video };

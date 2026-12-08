@@ -24,12 +24,12 @@ export function setInfo(s: ShotT) {
     const m = roomMeta(room, variant);
     return { kind: "room" as const, room, variant, meta: m, floorY: m.floorY ?? 0.88, clamp: true };
   }
-  return { kind: "stage" as const, room: null, variant: null, meta: null, floorY: s.set.floor === "none" ? 0.93 : (style.floors as any)[s.set.floor].top + 0.045, clamp: false };
+  return { kind: "stage" as const, room: null, variant: null, meta: null, floorY: s.set.floor === "none" ? 0.93 : style.floors[s.set.floor].top + 0.045, clamp: false };
 }
 
 export function baseCam(s: ShotT, cam: string): Rect {
   const si = setInfo(s);
-  if (si.kind === "room") return (si.meta!.cams as any)?.[cam] ?? FULL;
+  if (si.kind === "room") return (si.meta!.cams as Record<string, Rect> | undefined)?.[cam] ?? FULL;
   return FULL;
 }
 
@@ -118,7 +118,7 @@ export function buildBox(b: BuildT): Rect {
 }
 
 export function textWidth(text: string, size: number, weight: "700" | "800" = "700") {
-  const m = (metrics as any)[weight];
+  const m: Record<string, number> = metrics[weight];
   let w = 0;
   for (const ch of text) w += m[ch] ?? 0.6;
   return w * size;
