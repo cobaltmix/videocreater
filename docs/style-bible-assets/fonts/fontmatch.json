@@ -1,0 +1,2284 @@
+{
+ "title_benzo": [
+  {
+   "width_ratio": 0.991,
+   "iou": 0.576,
+   "ink_ratio": 1.313,
+   "score": 0.569,
+   "font": "Fredoka w700 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Fredoka[wdth,wght].ttf",
+   "wght": "700/100"
+  },
+  {
+   "width_ratio": 1.048,
+   "iou": 0.605,
+   "ink_ratio": 1.247,
+   "score": 0.567,
+   "font": "Poppins-ExtraBold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Poppins-ExtraBold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.994,
+   "iou": 0.531,
+   "ink_ratio": 1.309,
+   "score": 0.527,
+   "font": "SourGummy w900 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/SourGummy[wdth,wght].ttf",
+   "wght": "900/100"
+  },
+  {
+   "width_ratio": 0.959,
+   "iou": 0.53,
+   "ink_ratio": 1.087,
+   "score": 0.497,
+   "font": "PlaypenSans w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/PlaypenSans[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 1.081,
+   "iou": 0.547,
+   "ink_ratio": 1.177,
+   "score": 0.483,
+   "font": "Baloo2 w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Baloo2[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 1.026,
+   "iou": 0.503,
+   "ink_ratio": 0.85,
+   "score": 0.482,
+   "font": "Quicksand w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Quicksand[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.082,
+   "iou": 0.537,
+   "ink_ratio": 1.125,
+   "score": 0.472,
+   "font": "Nunito w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Nunito[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 0.92,
+   "iou": 0.522,
+   "ink_ratio": 1.303,
+   "score": 0.458,
+   "font": "Grandstander w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Grandstander[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.007,
+   "iou": 0.458,
+   "ink_ratio": 1.057,
+   "score": 0.452,
+   "font": "MPLUSRounded1c-ExtraBold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/MPLUSRounded1c-ExtraBold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.158,
+   "iou": 0.577,
+   "ink_ratio": 1.174,
+   "score": 0.45,
+   "font": "Montserrat w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Montserrat[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 0.92,
+   "iou": 0.505,
+   "ink_ratio": 0.88,
+   "score": 0.441,
+   "font": "Kalam-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Kalam-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.105,
+   "iou": 0.499,
+   "ink_ratio": 0.961,
+   "score": 0.415,
+   "font": "Gluten w500",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Gluten[slnt,wght].ttf",
+   "wght": 500
+  },
+  {
+   "width_ratio": 1.139,
+   "iou": 0.487,
+   "ink_ratio": 1.428,
+   "score": 0.376,
+   "font": "Sniglet-ExtraBold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Sniglet-ExtraBold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.084,
+   "iou": 0.441,
+   "ink_ratio": 1.165,
+   "score": 0.374,
+   "font": "Rubik w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Rubik[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.004,
+   "iou": 0.366,
+   "ink_ratio": 0.914,
+   "score": 0.362,
+   "font": "Sriracha-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Sriracha-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.181,
+   "iou": 0.505,
+   "ink_ratio": 1.24,
+   "score": 0.36,
+   "font": "Coiny-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Coiny-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.126,
+   "iou": 0.448,
+   "ink_ratio": 1.007,
+   "score": 0.347,
+   "font": "Archivo w700 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Archivo[wdth,wght].ttf",
+   "wght": "700/100"
+  },
+  {
+   "width_ratio": 1.11,
+   "iou": 0.428,
+   "ink_ratio": 0.817,
+   "score": 0.34,
+   "font": "Itim-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Itim-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.081,
+   "iou": 0.387,
+   "ink_ratio": 0.825,
+   "score": 0.322,
+   "font": "Mali-SemiBold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Mali-SemiBold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.054,
+   "iou": 0.362,
+   "ink_ratio": 0.648,
+   "score": 0.319,
+   "font": "Comfortaa w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Comfortaa[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.019,
+   "iou": 0.318,
+   "ink_ratio": 0.853,
+   "score": 0.303,
+   "font": "ComicNeue-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ComicNeue-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.089,
+   "iou": 0.363,
+   "ink_ratio": 0.901,
+   "score": 0.292,
+   "font": "Andika-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Andika-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.116,
+   "iou": 0.376,
+   "ink_ratio": 0.639,
+   "score": 0.283,
+   "font": "VarelaRound-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/VarelaRound-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.96,
+   "iou": 0.309,
+   "ink_ratio": 0.646,
+   "score": 0.278,
+   "font": "Gaegu-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Gaegu-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.1,
+   "iou": 0.357,
+   "ink_ratio": 0.741,
+   "score": 0.277,
+   "font": "GochiHand-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/GochiHand-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.292,
+   "iou": 0.511,
+   "ink_ratio": 1.315,
+   "score": 0.277,
+   "font": "Unbounded w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Unbounded[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.254,
+   "iou": 0.478,
+   "ink_ratio": 1.26,
+   "score": 0.275,
+   "font": "ArchivoBlack-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ArchivoBlack-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.156,
+   "iou": 0.4,
+   "ink_ratio": 1.061,
+   "score": 0.275,
+   "font": "Lexend w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Lexend[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 0.954,
+   "iou": 0.308,
+   "ink_ratio": 0.588,
+   "score": 0.271,
+   "font": "Delius-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Delius-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.065,
+   "iou": 0.31,
+   "ink_ratio": 0.605,
+   "score": 0.258,
+   "font": "ShortStack-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ShortStack-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.873,
+   "iou": 0.314,
+   "ink_ratio": 0.536,
+   "score": 0.212,
+   "font": "KiteOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/KiteOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.889,
+   "iou": 0.227,
+   "ink_ratio": 0.423,
+   "score": 0.138,
+   "font": "ComingSoon-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ComingSoon-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.782,
+   "iou": 0.294,
+   "ink_ratio": 0.67,
+   "score": 0.12,
+   "font": "PatrickHand-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/PatrickHand-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.314,
+   "iou": 0.358,
+   "ink_ratio": 0.849,
+   "score": 0.107,
+   "font": "KronaOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/KronaOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.421,
+   "iou": 0.411,
+   "ink_ratio": 1.322,
+   "score": 0.074,
+   "font": "DelaGothicOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/DelaGothicOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.483,
+   "iou": 0.374,
+   "ink_ratio": 1.088,
+   "score": -0.012,
+   "font": "LexendGiga w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/LexendGiga[wght].ttf",
+   "wght": 900
+  }
+ ],
+ "title_caffeine": [
+  {
+   "width_ratio": 1.067,
+   "iou": 0.6,
+   "ink_ratio": 1.15,
+   "score": 0.546,
+   "font": "PlaypenSans w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/PlaypenSans[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 1.009,
+   "iou": 0.531,
+   "ink_ratio": 1.251,
+   "score": 0.523,
+   "font": "Grandstander w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Grandstander[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.152,
+   "iou": 0.618,
+   "ink_ratio": 1.325,
+   "score": 0.497,
+   "font": "Poppins-ExtraBold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Poppins-ExtraBold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.074,
+   "iou": 0.511,
+   "ink_ratio": 1.34,
+   "score": 0.452,
+   "font": "SourGummy w800 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/SourGummy[wdth,wght].ttf",
+   "wght": "800/100"
+  },
+  {
+   "width_ratio": 1.153,
+   "iou": 0.542,
+   "ink_ratio": 1.194,
+   "score": 0.419,
+   "font": "Nunito w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Nunito[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.136,
+   "iou": 0.52,
+   "ink_ratio": 1.356,
+   "score": 0.411,
+   "font": "Fredoka w700 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Fredoka[wdth,wght].ttf",
+   "wght": "700/100"
+  },
+  {
+   "width_ratio": 1.044,
+   "iou": 0.422,
+   "ink_ratio": 0.952,
+   "score": 0.387,
+   "font": "Kalam-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Kalam-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.094,
+   "iou": 0.46,
+   "ink_ratio": 0.935,
+   "score": 0.385,
+   "font": "Quicksand w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Quicksand[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.099,
+   "iou": 0.463,
+   "ink_ratio": 1.1,
+   "score": 0.384,
+   "font": "MPLUSRounded1c-ExtraBold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/MPLUSRounded1c-ExtraBold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.011,
+   "iou": 0.388,
+   "ink_ratio": 0.836,
+   "score": 0.379,
+   "font": "Sniglet-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Sniglet-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.172,
+   "iou": 0.51,
+   "ink_ratio": 1.244,
+   "score": 0.373,
+   "font": "Baloo2 w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Baloo2[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 1.203,
+   "iou": 0.525,
+   "ink_ratio": 1.008,
+   "score": 0.362,
+   "font": "Gluten w500",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Gluten[slnt,wght].ttf",
+   "wght": 500
+  },
+  {
+   "width_ratio": 1.186,
+   "iou": 0.496,
+   "ink_ratio": 1.221,
+   "score": 0.347,
+   "font": "Rubik w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Rubik[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.249,
+   "iou": 0.531,
+   "ink_ratio": 1.251,
+   "score": 0.332,
+   "font": "Montserrat w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Montserrat[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 1.147,
+   "iou": 0.41,
+   "ink_ratio": 0.868,
+   "score": 0.292,
+   "font": "Mali-SemiBold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Mali-SemiBold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.286,
+   "iou": 0.519,
+   "ink_ratio": 1.334,
+   "score": 0.29,
+   "font": "Coiny-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Coiny-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.155,
+   "iou": 0.388,
+   "ink_ratio": 0.956,
+   "score": 0.264,
+   "font": "Sriracha-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Sriracha-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.211,
+   "iou": 0.423,
+   "ink_ratio": 0.97,
+   "score": 0.254,
+   "font": "Archivo w600 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Archivo[wdth,wght].ttf",
+   "wght": "600/100"
+  },
+  {
+   "width_ratio": 0.89,
+   "iou": 0.342,
+   "ink_ratio": 0.8,
+   "score": 0.254,
+   "font": "PatrickHand-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/PatrickHand-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.388,
+   "iou": 0.549,
+   "ink_ratio": 1.239,
+   "score": 0.239,
+   "font": "Unbounded w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Unbounded[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.243,
+   "iou": 0.431,
+   "ink_ratio": 1.112,
+   "score": 0.237,
+   "font": "Lexend w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Lexend[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.041,
+   "iou": 0.263,
+   "ink_ratio": 0.606,
+   "score": 0.231,
+   "font": "Delius-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Delius-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.152,
+   "iou": 0.344,
+   "ink_ratio": 0.871,
+   "score": 0.222,
+   "font": "ComicNeue-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ComicNeue-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.13,
+   "iou": 0.324,
+   "ink_ratio": 0.732,
+   "score": 0.22,
+   "font": "Comfortaa w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Comfortaa[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.191,
+   "iou": 0.365,
+   "ink_ratio": 0.949,
+   "score": 0.212,
+   "font": "Andika-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Andika-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.191,
+   "iou": 0.364,
+   "ink_ratio": 0.855,
+   "score": 0.212,
+   "font": "Itim-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Itim-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.15,
+   "iou": 0.328,
+   "ink_ratio": 0.743,
+   "score": 0.208,
+   "font": "Gaegu-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Gaegu-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.178,
+   "iou": 0.331,
+   "ink_ratio": 0.643,
+   "score": 0.189,
+   "font": "ShortStack-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ShortStack-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.213,
+   "iou": 0.352,
+   "ink_ratio": 0.707,
+   "score": 0.182,
+   "font": "VarelaRound-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/VarelaRound-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.368,
+   "iou": 0.47,
+   "ink_ratio": 1.342,
+   "score": 0.176,
+   "font": "ArchivoBlack-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ArchivoBlack-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.933,
+   "iou": 0.206,
+   "ink_ratio": 0.554,
+   "score": 0.153,
+   "font": "KiteOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/KiteOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.948,
+   "iou": 0.151,
+   "ink_ratio": 0.485,
+   "score": 0.11,
+   "font": "ComingSoon-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ComingSoon-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.432,
+   "iou": 0.429,
+   "ink_ratio": 0.929,
+   "score": 0.083,
+   "font": "KronaOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/KronaOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.347,
+   "iou": 0.334,
+   "ink_ratio": 0.93,
+   "score": 0.056,
+   "font": "GochiHand-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/GochiHand-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.588,
+   "iou": 0.455,
+   "ink_ratio": 1.383,
+   "score": -0.016,
+   "font": "DelaGothicOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/DelaGothicOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.556,
+   "iou": 0.373,
+   "ink_ratio": 0.981,
+   "score": -0.071,
+   "font": "LexendGiga w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/LexendGiga[wght].ttf",
+   "wght": 700
+  }
+ ],
+ "caption_motivated": [
+  {
+   "width_ratio": 1.081,
+   "iou": 0.498,
+   "ink_ratio": 1.446,
+   "score": 0.433,
+   "font": "Fredoka w700 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Fredoka[wdth,wght].ttf",
+   "wght": "700/100"
+  },
+  {
+   "width_ratio": 1.024,
+   "iou": 0.431,
+   "ink_ratio": 1.007,
+   "score": 0.412,
+   "font": "ComicNeue-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ComicNeue-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.004,
+   "iou": 0.394,
+   "ink_ratio": 1.021,
+   "score": 0.391,
+   "font": "PlaypenSans w600",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/PlaypenSans[wght].ttf",
+   "wght": 600
+  },
+  {
+   "width_ratio": 1.119,
+   "iou": 0.468,
+   "ink_ratio": 1.298,
+   "score": 0.373,
+   "font": "Nunito w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Nunito[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.089,
+   "iou": 0.439,
+   "ink_ratio": 1.319,
+   "score": 0.368,
+   "font": "Lexend w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Lexend[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 0.998,
+   "iou": 0.347,
+   "ink_ratio": 0.947,
+   "score": 0.345,
+   "font": "Sriracha-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Sriracha-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.127,
+   "iou": 0.44,
+   "ink_ratio": 1.483,
+   "score": 0.338,
+   "font": "Poppins-Black",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Poppins-Black.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.111,
+   "iou": 0.416,
+   "ink_ratio": 1.305,
+   "score": 0.327,
+   "font": "Baloo2 w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Baloo2[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 1.105,
+   "iou": 0.406,
+   "ink_ratio": 0.828,
+   "score": 0.322,
+   "font": "Gaegu-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Gaegu-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.145,
+   "iou": 0.433,
+   "ink_ratio": 1.414,
+   "score": 0.317,
+   "font": "Montserrat w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Montserrat[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.012,
+   "iou": 0.311,
+   "ink_ratio": 0.985,
+   "score": 0.302,
+   "font": "Mali-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Mali-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.952,
+   "iou": 0.338,
+   "ink_ratio": 1.056,
+   "score": 0.3,
+   "font": "Kalam-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Kalam-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.083,
+   "iou": 0.362,
+   "ink_ratio": 1.04,
+   "score": 0.295,
+   "font": "Andika-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Andika-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.062,
+   "iou": 0.338,
+   "ink_ratio": 1.183,
+   "score": 0.289,
+   "font": "Archivo w600 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Archivo[wdth,wght].ttf",
+   "wght": "600/100"
+  },
+  {
+   "width_ratio": 1.085,
+   "iou": 0.355,
+   "ink_ratio": 1.477,
+   "score": 0.287,
+   "font": "Grandstander w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Grandstander[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.266,
+   "iou": 0.484,
+   "ink_ratio": 1.384,
+   "score": 0.271,
+   "font": "DelaGothicOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/DelaGothicOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.159,
+   "iou": 0.398,
+   "ink_ratio": 1.194,
+   "score": 0.271,
+   "font": "MPLUSRounded1c-ExtraBold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/MPLUSRounded1c-ExtraBold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.028,
+   "iou": 0.279,
+   "ink_ratio": 0.894,
+   "score": 0.257,
+   "font": "Sniglet-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Sniglet-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.111,
+   "iou": 0.341,
+   "ink_ratio": 0.849,
+   "score": 0.252,
+   "font": "VarelaRound-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/VarelaRound-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.962,
+   "iou": 0.279,
+   "ink_ratio": 0.545,
+   "score": 0.249,
+   "font": "ComingSoon-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ComingSoon-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.192,
+   "iou": 0.401,
+   "ink_ratio": 1.433,
+   "score": 0.247,
+   "font": "Rubik w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Rubik[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 1.194,
+   "iou": 0.394,
+   "ink_ratio": 1.426,
+   "score": 0.238,
+   "font": "SourGummy w900 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/SourGummy[wdth,wght].ttf",
+   "wght": "900/100"
+  },
+  {
+   "width_ratio": 0.827,
+   "iou": 0.356,
+   "ink_ratio": 0.859,
+   "score": 0.218,
+   "font": "PatrickHand-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/PatrickHand-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.31,
+   "iou": 0.464,
+   "ink_ratio": 1.435,
+   "score": 0.216,
+   "font": "Coiny-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Coiny-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.829,
+   "iou": 0.329,
+   "ink_ratio": 0.652,
+   "score": 0.193,
+   "font": "KiteOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/KiteOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.121,
+   "iou": 0.286,
+   "ink_ratio": 1.031,
+   "score": 0.189,
+   "font": "Quicksand w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Quicksand[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.141,
+   "iou": 0.3,
+   "ink_ratio": 0.835,
+   "score": 0.187,
+   "font": "Comfortaa w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Comfortaa[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.099,
+   "iou": 0.264,
+   "ink_ratio": 0.898,
+   "score": 0.185,
+   "font": "Itim-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Itim-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.284,
+   "iou": 0.404,
+   "ink_ratio": 1.477,
+   "score": 0.177,
+   "font": "ArchivoBlack-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ArchivoBlack-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.978,
+   "iou": 0.185,
+   "ink_ratio": 0.696,
+   "score": 0.168,
+   "font": "Delius-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Delius-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.379,
+   "iou": 0.453,
+   "ink_ratio": 1.425,
+   "score": 0.15,
+   "font": "Unbounded w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Unbounded[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.335,
+   "iou": 0.414,
+   "ink_ratio": 1.107,
+   "score": 0.145,
+   "font": "Gluten w500",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Gluten[slnt,wght].ttf",
+   "wght": 500
+  },
+  {
+   "width_ratio": 1.179,
+   "iou": 0.282,
+   "ink_ratio": 0.942,
+   "score": 0.139,
+   "font": "GochiHand-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/GochiHand-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.409,
+   "iou": 0.432,
+   "ink_ratio": 1.08,
+   "score": 0.105,
+   "font": "LexendGiga w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/LexendGiga[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.262,
+   "iou": 0.232,
+   "ink_ratio": 0.736,
+   "score": 0.023,
+   "font": "ShortStack-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ShortStack-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.353,
+   "iou": 0.283,
+   "ink_ratio": 1.024,
+   "score": 0.001,
+   "font": "KronaOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/KronaOne-Regular.ttf",
+   "wght": null
+  }
+ ],
+ "caption_energized": [
+  {
+   "width_ratio": 1.009,
+   "iou": 0.661,
+   "ink_ratio": 1.019,
+   "score": 0.654,
+   "font": "PlaypenSans w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/PlaypenSans[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.082,
+   "iou": 0.635,
+   "ink_ratio": 1.344,
+   "score": 0.569,
+   "font": "Fredoka w700 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Fredoka[wdth,wght].ttf",
+   "wght": "700/100"
+  },
+  {
+   "width_ratio": 1.144,
+   "iou": 0.64,
+   "ink_ratio": 1.192,
+   "score": 0.524,
+   "font": "Nunito w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Nunito[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.125,
+   "iou": 0.611,
+   "ink_ratio": 1.2,
+   "score": 0.512,
+   "font": "Lexend w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Lexend[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.052,
+   "iou": 0.551,
+   "ink_ratio": 1.281,
+   "score": 0.51,
+   "font": "Poppins-Black",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Poppins-Black.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.056,
+   "iou": 0.537,
+   "ink_ratio": 0.91,
+   "score": 0.493,
+   "font": "Andika-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Andika-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.114,
+   "iou": 0.571,
+   "ink_ratio": 1.187,
+   "score": 0.48,
+   "font": "Baloo2 w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Baloo2[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 1.209,
+   "iou": 0.64,
+   "ink_ratio": 1.304,
+   "score": 0.473,
+   "font": "Rubik w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Rubik[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 1.041,
+   "iou": 0.496,
+   "ink_ratio": 0.894,
+   "score": 0.464,
+   "font": "Mali-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Mali-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.058,
+   "iou": 0.508,
+   "ink_ratio": 0.803,
+   "score": 0.461,
+   "font": "Itim-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Itim-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.191,
+   "iou": 0.603,
+   "ink_ratio": 1.191,
+   "score": 0.45,
+   "font": "Montserrat w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Montserrat[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 0.996,
+   "iou": 0.454,
+   "ink_ratio": 0.836,
+   "score": 0.45,
+   "font": "Sniglet-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Sniglet-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.256,
+   "iou": 0.641,
+   "ink_ratio": 1.265,
+   "score": 0.436,
+   "font": "Coiny-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Coiny-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.252,
+   "iou": 0.624,
+   "ink_ratio": 1.224,
+   "score": 0.423,
+   "font": "DelaGothicOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/DelaGothicOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.034,
+   "iou": 0.443,
+   "ink_ratio": 0.889,
+   "score": 0.415,
+   "font": "Sriracha-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Sriracha-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.903,
+   "iou": 0.484,
+   "ink_ratio": 0.897,
+   "score": 0.407,
+   "font": "Kalam-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Kalam-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.135,
+   "iou": 0.503,
+   "ink_ratio": 1.041,
+   "score": 0.395,
+   "font": "MPLUSRounded1c-ExtraBold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/MPLUSRounded1c-ExtraBold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.101,
+   "iou": 0.471,
+   "ink_ratio": 1.266,
+   "score": 0.39,
+   "font": "Grandstander w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Grandstander[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.189,
+   "iou": 0.537,
+   "ink_ratio": 1.341,
+   "score": 0.385,
+   "font": "SourGummy w900 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/SourGummy[wdth,wght].ttf",
+   "wght": "900/100"
+  },
+  {
+   "width_ratio": 1.097,
+   "iou": 0.454,
+   "ink_ratio": 0.74,
+   "score": 0.376,
+   "font": "Gaegu-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Gaegu-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.105,
+   "iou": 0.457,
+   "ink_ratio": 0.94,
+   "score": 0.372,
+   "font": "ComicNeue-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ComicNeue-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.127,
+   "iou": 0.464,
+   "ink_ratio": 0.988,
+   "score": 0.362,
+   "font": "Quicksand w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Quicksand[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.086,
+   "iou": 0.426,
+   "ink_ratio": 0.733,
+   "score": 0.357,
+   "font": "VarelaRound-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/VarelaRound-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.226,
+   "iou": 0.535,
+   "ink_ratio": 1.232,
+   "score": 0.354,
+   "font": "Archivo w800 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Archivo[wdth,wght].ttf",
+   "wght": "800/100"
+  },
+  {
+   "width_ratio": 1.019,
+   "iou": 0.365,
+   "ink_ratio": 0.615,
+   "score": 0.35,
+   "font": "Delius-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Delius-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.297,
+   "iou": 0.57,
+   "ink_ratio": 1.315,
+   "score": 0.332,
+   "font": "ArchivoBlack-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ArchivoBlack-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.157,
+   "iou": 0.424,
+   "ink_ratio": 0.756,
+   "score": 0.298,
+   "font": "Comfortaa w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Comfortaa[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 0.783,
+   "iou": 0.423,
+   "ink_ratio": 0.688,
+   "score": 0.249,
+   "font": "PatrickHand-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/PatrickHand-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.163,
+   "iou": 0.361,
+   "ink_ratio": 0.648,
+   "score": 0.23,
+   "font": "ShortStack-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ShortStack-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.11,
+   "iou": 0.31,
+   "ink_ratio": 0.85,
+   "score": 0.222,
+   "font": "GochiHand-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/GochiHand-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.449,
+   "iou": 0.568,
+   "ink_ratio": 0.999,
+   "score": 0.209,
+   "font": "LexendGiga w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/LexendGiga[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.402,
+   "iou": 0.526,
+   "ink_ratio": 1.249,
+   "score": 0.204,
+   "font": "Unbounded w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Unbounded[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 0.776,
+   "iou": 0.381,
+   "ink_ratio": 0.515,
+   "score": 0.202,
+   "font": "KiteOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/KiteOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.323,
+   "iou": 0.447,
+   "ink_ratio": 1.018,
+   "score": 0.189,
+   "font": "Gluten w500",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Gluten[slnt,wght].ttf",
+   "wght": 500
+  },
+  {
+   "width_ratio": 1.366,
+   "iou": 0.474,
+   "ink_ratio": 0.93,
+   "score": 0.181,
+   "font": "KronaOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/KronaOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.832,
+   "iou": 0.213,
+   "ink_ratio": 0.458,
+   "score": 0.079,
+   "font": "ComingSoon-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ComingSoon-Regular.ttf",
+   "wght": null
+  }
+ ],
+ "thumb_every": [
+  {
+   "width_ratio": 0.943,
+   "iou": 0.854,
+   "ink_ratio": 0.977,
+   "score": 0.809,
+   "font": "Archivo w900 wdth125",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Archivo[wdth,wght].ttf",
+   "wght": "900/125"
+  },
+  {
+   "width_ratio": 0.967,
+   "iou": 0.793,
+   "ink_ratio": 0.874,
+   "score": 0.766,
+   "font": "Fredoka w700 wdth125",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Fredoka[wdth,wght].ttf",
+   "wght": "700/125"
+  },
+  {
+   "width_ratio": 0.832,
+   "iou": 0.845,
+   "ink_ratio": 1.012,
+   "score": 0.711,
+   "font": "Unbounded w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Unbounded[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 0.866,
+   "iou": 0.805,
+   "ink_ratio": 1.005,
+   "score": 0.698,
+   "font": "DelaGothicOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/DelaGothicOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.775,
+   "iou": 0.863,
+   "ink_ratio": 0.98,
+   "score": 0.683,
+   "font": "ArchivoBlack-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ArchivoBlack-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.856,
+   "iou": 0.782,
+   "ink_ratio": 0.869,
+   "score": 0.667,
+   "font": "LexendGiga w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/LexendGiga[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 0.906,
+   "iou": 0.742,
+   "ink_ratio": 1.045,
+   "score": 0.667,
+   "font": "SourGummy w900 wdth125",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/SourGummy[wdth,wght].ttf",
+   "wght": "900/125"
+  },
+  {
+   "width_ratio": 0.737,
+   "iou": 0.854,
+   "ink_ratio": 1.054,
+   "score": 0.644,
+   "font": "Montserrat w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Montserrat[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 0.693,
+   "iou": 0.868,
+   "ink_ratio": 1.024,
+   "score": 0.622,
+   "font": "Rubik w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Rubik[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 0.702,
+   "iou": 0.839,
+   "ink_ratio": 0.979,
+   "score": 0.601,
+   "font": "Lexend w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Lexend[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 0.719,
+   "iou": 0.749,
+   "ink_ratio": 0.988,
+   "score": 0.524,
+   "font": "Coiny-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Coiny-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.654,
+   "iou": 0.793,
+   "ink_ratio": 0.928,
+   "score": 0.516,
+   "font": "Baloo2 w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Baloo2[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 0.651,
+   "iou": 0.79,
+   "ink_ratio": 0.863,
+   "score": 0.511,
+   "font": "Nunito w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Nunito[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 0.766,
+   "iou": 0.671,
+   "ink_ratio": 0.985,
+   "score": 0.484,
+   "font": "Gluten w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Gluten[slnt,wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 0.79,
+   "iou": 0.646,
+   "ink_ratio": 0.71,
+   "score": 0.478,
+   "font": "KronaOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/KronaOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.6,
+   "iou": 0.797,
+   "ink_ratio": 0.835,
+   "score": 0.477,
+   "font": "MPLUSRounded1c-ExtraBold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/MPLUSRounded1c-ExtraBold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.666,
+   "iou": 0.72,
+   "ink_ratio": 1.04,
+   "score": 0.453,
+   "font": "Poppins-Black",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Poppins-Black.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.58,
+   "iou": 0.783,
+   "ink_ratio": 0.842,
+   "score": 0.447,
+   "font": "PlaypenSans w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/PlaypenSans[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 0.705,
+   "iou": 0.681,
+   "ink_ratio": 1.111,
+   "score": 0.445,
+   "font": "Sniglet-ExtraBold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Sniglet-ExtraBold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.651,
+   "iou": 0.713,
+   "ink_ratio": 0.768,
+   "score": 0.434,
+   "font": "Mali-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Mali-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.538,
+   "iou": 0.772,
+   "ink_ratio": 0.891,
+   "score": 0.402,
+   "font": "Grandstander w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Grandstander[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 0.627,
+   "iou": 0.666,
+   "ink_ratio": 0.696,
+   "score": 0.368,
+   "font": "Quicksand w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Quicksand[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 0.644,
+   "iou": 0.637,
+   "ink_ratio": 0.705,
+   "score": 0.352,
+   "font": "Andika-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Andika-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.64,
+   "iou": 0.606,
+   "ink_ratio": 0.623,
+   "score": 0.318,
+   "font": "Itim-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Itim-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.603,
+   "iou": 0.588,
+   "ink_ratio": 0.653,
+   "score": 0.27,
+   "font": "ComicNeue-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ComicNeue-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.604,
+   "iou": 0.567,
+   "ink_ratio": 0.723,
+   "score": 0.25,
+   "font": "Sriracha-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Sriracha-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.669,
+   "iou": 0.512,
+   "ink_ratio": 0.53,
+   "score": 0.247,
+   "font": "VarelaRound-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/VarelaRound-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.562,
+   "iou": 0.584,
+   "ink_ratio": 0.744,
+   "score": 0.234,
+   "font": "Kalam-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Kalam-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.627,
+   "iou": 0.518,
+   "ink_ratio": 0.545,
+   "score": 0.219,
+   "font": "Comfortaa w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Comfortaa[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 0.582,
+   "iou": 0.525,
+   "ink_ratio": 0.56,
+   "score": 0.19,
+   "font": "Gaegu-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Gaegu-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.634,
+   "iou": 0.439,
+   "ink_ratio": 0.484,
+   "score": 0.146,
+   "font": "ShortStack-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ShortStack-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.553,
+   "iou": 0.437,
+   "ink_ratio": 0.444,
+   "score": 0.079,
+   "font": "Delius-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Delius-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.505,
+   "iou": 0.466,
+   "ink_ratio": 0.557,
+   "score": 0.07,
+   "font": "PatrickHand-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/PatrickHand-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.547,
+   "iou": 0.328,
+   "ink_ratio": 0.345,
+   "score": -0.034,
+   "font": "ComingSoon-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ComingSoon-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.515,
+   "iou": 0.351,
+   "ink_ratio": 0.408,
+   "score": -0.037,
+   "font": "KiteOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/KiteOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.588,
+   "iou": 0.284,
+   "ink_ratio": 0.58,
+   "score": -0.046,
+   "font": "GochiHand-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/GochiHand-Regular.ttf",
+   "wght": null
+  }
+ ],
+ "thumb_effects": [
+  {
+   "width_ratio": 1.001,
+   "iou": 0.763,
+   "ink_ratio": 0.997,
+   "score": 0.762,
+   "font": "Fredoka w700 wdth125",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Fredoka[wdth,wght].ttf",
+   "wght": "700/125"
+  },
+  {
+   "width_ratio": 0.962,
+   "iou": 0.739,
+   "ink_ratio": 1.011,
+   "score": 0.708,
+   "font": "SourGummy w800 wdth125",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/SourGummy[wdth,wght].ttf",
+   "wght": "800/125"
+  },
+  {
+   "width_ratio": 0.926,
+   "iou": 0.734,
+   "ink_ratio": 0.972,
+   "score": 0.674,
+   "font": "Archivo w800 wdth125",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Archivo[wdth,wght].ttf",
+   "wght": "800/125"
+  },
+  {
+   "width_ratio": 0.87,
+   "iou": 0.768,
+   "ink_ratio": 0.941,
+   "score": 0.664,
+   "font": "LexendGiga w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/LexendGiga[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 0.923,
+   "iou": 0.691,
+   "ink_ratio": 1.074,
+   "score": 0.629,
+   "font": "DelaGothicOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/DelaGothicOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.701,
+   "iou": 0.84,
+   "ink_ratio": 0.999,
+   "score": 0.6,
+   "font": "Montserrat w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Montserrat[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 0.737,
+   "iou": 0.798,
+   "ink_ratio": 1.065,
+   "score": 0.588,
+   "font": "Coiny-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Coiny-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.788,
+   "iou": 0.75,
+   "ink_ratio": 1.069,
+   "score": 0.58,
+   "font": "ArchivoBlack-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ArchivoBlack-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.814,
+   "iou": 0.722,
+   "ink_ratio": 1.075,
+   "score": 0.573,
+   "font": "Unbounded w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Unbounded[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 0.702,
+   "iou": 0.766,
+   "ink_ratio": 1.046,
+   "score": 0.528,
+   "font": "Lexend w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Lexend[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 0.653,
+   "iou": 0.8,
+   "ink_ratio": 0.973,
+   "score": 0.523,
+   "font": "Baloo2 w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Baloo2[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 0.709,
+   "iou": 0.749,
+   "ink_ratio": 1.103,
+   "score": 0.516,
+   "font": "Rubik w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Rubik[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 0.621,
+   "iou": 0.759,
+   "ink_ratio": 0.86,
+   "score": 0.456,
+   "font": "MPLUSRounded1c-ExtraBold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/MPLUSRounded1c-ExtraBold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.698,
+   "iou": 0.692,
+   "ink_ratio": 1.24,
+   "score": 0.45,
+   "font": "Sniglet-ExtraBold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Sniglet-ExtraBold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.716,
+   "iou": 0.664,
+   "ink_ratio": 0.992,
+   "score": 0.437,
+   "font": "Gluten w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Gluten[slnt,wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 0.657,
+   "iou": 0.701,
+   "ink_ratio": 0.955,
+   "score": 0.427,
+   "font": "Nunito w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Nunito[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 0.853,
+   "iou": 0.493,
+   "ink_ratio": 0.753,
+   "score": 0.376,
+   "font": "KronaOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/KronaOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.643,
+   "iou": 0.652,
+   "ink_ratio": 0.782,
+   "score": 0.366,
+   "font": "Mali-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Mali-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.65,
+   "iou": 0.639,
+   "ink_ratio": 1.127,
+   "score": 0.359,
+   "font": "Poppins-Black",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Poppins-Black.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.608,
+   "iou": 0.657,
+   "ink_ratio": 0.919,
+   "score": 0.344,
+   "font": "PlaypenSans w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/PlaypenSans[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 0.643,
+   "iou": 0.61,
+   "ink_ratio": 0.755,
+   "score": 0.325,
+   "font": "Andika-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Andika-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.644,
+   "iou": 0.584,
+   "ink_ratio": 0.693,
+   "score": 0.299,
+   "font": "ComicNeue-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ComicNeue-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.712,
+   "iou": 0.524,
+   "ink_ratio": 0.557,
+   "score": 0.293,
+   "font": "ShortStack-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ShortStack-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.576,
+   "iou": 0.627,
+   "ink_ratio": 1.119,
+   "score": 0.287,
+   "font": "Grandstander w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Grandstander[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 0.665,
+   "iou": 0.553,
+   "ink_ratio": 0.679,
+   "score": 0.285,
+   "font": "Itim-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Itim-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.627,
+   "iou": 0.58,
+   "ink_ratio": 0.749,
+   "score": 0.281,
+   "font": "Quicksand w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Quicksand[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 0.594,
+   "iou": 0.595,
+   "ink_ratio": 0.743,
+   "score": 0.271,
+   "font": "Kalam-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Kalam-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.621,
+   "iou": 0.556,
+   "ink_ratio": 0.75,
+   "score": 0.253,
+   "font": "Sriracha-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Sriracha-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.678,
+   "iou": 0.497,
+   "ink_ratio": 0.565,
+   "score": 0.239,
+   "font": "VarelaRound-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/VarelaRound-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.601,
+   "iou": 0.519,
+   "ink_ratio": 0.586,
+   "score": 0.2,
+   "font": "Gaegu-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Gaegu-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.648,
+   "iou": 0.438,
+   "ink_ratio": 0.591,
+   "score": 0.157,
+   "font": "Comfortaa w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Comfortaa[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 0.69,
+   "iou": 0.325,
+   "ink_ratio": 0.749,
+   "score": 0.077,
+   "font": "GochiHand-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/GochiHand-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.569,
+   "iou": 0.415,
+   "ink_ratio": 0.466,
+   "score": 0.07,
+   "font": "Delius-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Delius-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.517,
+   "iou": 0.35,
+   "ink_ratio": 0.634,
+   "score": -0.036,
+   "font": "PatrickHand-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/PatrickHand-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.512,
+   "iou": 0.334,
+   "ink_ratio": 0.437,
+   "score": -0.057,
+   "font": "KiteOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/KiteOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.534,
+   "iou": 0.282,
+   "ink_ratio": 0.387,
+   "score": -0.091,
+   "font": "ComingSoon-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ComingSoon-Regular.ttf",
+   "wght": null
+  }
+ ],
+ "thumb_label_benzo": [
+  {
+   "width_ratio": 0.977,
+   "iou": 0.444,
+   "ink_ratio": 1.223,
+   "score": 0.426,
+   "font": "Kalam-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Kalam-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.132,
+   "iou": 0.482,
+   "ink_ratio": 1.065,
+   "score": 0.377,
+   "font": "Itim-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Itim-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.151,
+   "iou": 0.485,
+   "ink_ratio": 1.787,
+   "score": 0.364,
+   "font": "Fredoka w700 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Fredoka[wdth,wght].ttf",
+   "wght": "700/100"
+  },
+  {
+   "width_ratio": 1.048,
+   "iou": 0.368,
+   "ink_ratio": 1.161,
+   "score": 0.33,
+   "font": "Sriracha-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Sriracha-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.1,
+   "iou": 0.385,
+   "ink_ratio": 1.523,
+   "score": 0.305,
+   "font": "PlaypenSans w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/PlaypenSans[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 1.084,
+   "iou": 0.337,
+   "ink_ratio": 0.825,
+   "score": 0.27,
+   "font": "Delius-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Delius-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.122,
+   "iou": 0.364,
+   "ink_ratio": 1.207,
+   "score": 0.266,
+   "font": "Mali-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Mali-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.132,
+   "iou": 0.363,
+   "ink_ratio": 1.205,
+   "score": 0.258,
+   "font": "Andika-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Andika-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.225,
+   "iou": 0.434,
+   "ink_ratio": 1.573,
+   "score": 0.254,
+   "font": "Nunito w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Nunito[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.077,
+   "iou": 0.31,
+   "ink_ratio": 1.121,
+   "score": 0.248,
+   "font": "GochiHand-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/GochiHand-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.064,
+   "iou": 0.3,
+   "ink_ratio": 1.101,
+   "score": 0.248,
+   "font": "Sniglet-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Sniglet-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.145,
+   "iou": 0.357,
+   "ink_ratio": 0.951,
+   "score": 0.241,
+   "font": "Gaegu-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Gaegu-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.154,
+   "iou": 0.36,
+   "ink_ratio": 1.694,
+   "score": 0.236,
+   "font": "Poppins-Black",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Poppins-Black.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.222,
+   "iou": 0.397,
+   "ink_ratio": 1.575,
+   "score": 0.22,
+   "font": "Lexend w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Lexend[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.244,
+   "iou": 0.399,
+   "ink_ratio": 1.754,
+   "score": 0.204,
+   "font": "SourGummy w900 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/SourGummy[wdth,wght].ttf",
+   "wght": "900/100"
+  },
+  {
+   "width_ratio": 1.167,
+   "iou": 0.326,
+   "ink_ratio": 1.249,
+   "score": 0.192,
+   "font": "ComicNeue-Bold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ComicNeue-Bold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 0.826,
+   "iou": 0.327,
+   "ink_ratio": 0.716,
+   "score": 0.188,
+   "font": "KiteOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/KiteOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.174,
+   "iou": 0.323,
+   "ink_ratio": 0.977,
+   "score": 0.184,
+   "font": "VarelaRound-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/VarelaRound-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.302,
+   "iou": 0.42,
+   "ink_ratio": 1.757,
+   "score": 0.178,
+   "font": "Montserrat w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Montserrat[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.344,
+   "iou": 0.438,
+   "ink_ratio": 1.7,
+   "score": 0.163,
+   "font": "Coiny-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Coiny-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.376,
+   "iou": 0.453,
+   "ink_ratio": 1.656,
+   "score": 0.152,
+   "font": "DelaGothicOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/DelaGothicOne-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.219,
+   "iou": 0.327,
+   "ink_ratio": 1.324,
+   "score": 0.152,
+   "font": "Quicksand w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Quicksand[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.235,
+   "iou": 0.337,
+   "ink_ratio": 1.609,
+   "score": 0.15,
+   "font": "Baloo2 w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Baloo2[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 0.817,
+   "iou": 0.292,
+   "ink_ratio": 0.944,
+   "score": 0.145,
+   "font": "PatrickHand-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/PatrickHand-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.222,
+   "iou": 0.307,
+   "ink_ratio": 1.419,
+   "score": 0.13,
+   "font": "MPLUSRounded1c-ExtraBold",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/MPLUSRounded1c-ExtraBold.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.232,
+   "iou": 0.313,
+   "ink_ratio": 1.682,
+   "score": 0.128,
+   "font": "Grandstander w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Grandstander[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.331,
+   "iou": 0.388,
+   "ink_ratio": 1.774,
+   "score": 0.123,
+   "font": "Rubik w800",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Rubik[wght].ttf",
+   "wght": 800
+  },
+  {
+   "width_ratio": 1.254,
+   "iou": 0.313,
+   "ink_ratio": 1.427,
+   "score": 0.11,
+   "font": "Archivo w600 wdth100",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Archivo[wdth,wght].ttf",
+   "wght": "600/100"
+  },
+  {
+   "width_ratio": 0.9,
+   "iou": 0.185,
+   "ink_ratio": 0.571,
+   "score": 0.105,
+   "font": "ComingSoon-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ComingSoon-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.248,
+   "iou": 0.265,
+   "ink_ratio": 0.987,
+   "score": 0.067,
+   "font": "Comfortaa w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Comfortaa[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.421,
+   "iou": 0.347,
+   "ink_ratio": 1.725,
+   "score": 0.01,
+   "font": "ArchivoBlack-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ArchivoBlack-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.399,
+   "iou": 0.287,
+   "ink_ratio": 1.365,
+   "score": -0.032,
+   "font": "Gluten w500",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Gluten[slnt,wght].ttf",
+   "wght": 500
+  },
+  {
+   "width_ratio": 1.302,
+   "iou": 0.195,
+   "ink_ratio": 0.881,
+   "score": -0.047,
+   "font": "ShortStack-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/ShortStack-Regular.ttf",
+   "wght": null
+  },
+  {
+   "width_ratio": 1.54,
+   "iou": 0.34,
+   "ink_ratio": 1.701,
+   "score": -0.092,
+   "font": "Unbounded w700",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/Unbounded[wght].ttf",
+   "wght": 700
+  },
+  {
+   "width_ratio": 1.579,
+   "iou": 0.322,
+   "ink_ratio": 1.333,
+   "score": -0.141,
+   "font": "LexendGiga w900",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/LexendGiga[wght].ttf",
+   "wght": 900
+  },
+  {
+   "width_ratio": 1.534,
+   "iou": 0.28,
+   "ink_ratio": 1.264,
+   "score": -0.147,
+   "font": "KronaOne-Regular",
+   "fontpath": "/tmp/claude-1000/s/785055948985/scratchpad/fonts/KronaOne-Regular.ttf",
+   "wght": null
+  }
+ ]
+}

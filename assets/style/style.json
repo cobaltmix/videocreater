@@ -1,0 +1,62 @@
+{
+  "_comment": "LOCKED house style. Every art provider and every Remotion component reads these values. Change only on owner request, then bump styleVersion (library assets record the version they were made with). Numbers come from docs/style-bible.md (measured) unless marked opinion.",
+  "styleVersion": 1,
+  "canvas": { "width": 1920, "height": 1080, "fps": 30 },
+  "colors": {
+    "stage": "#FFD54F",
+    "_stage_note": "our own yellow, in the same family as the reference #FED042 (style-bible §1.1). Opinion: not identical, to keep our own identity.",
+    "ink": "#141414",
+    "red": "#E8231A",
+    "white": "#FFFFFF",
+    "menuBackground": "#FFFFFF",
+    "shadow": "rgba(20,20,20,0.12)"
+  },
+  "floors": {
+    "_note": "top edge as a fraction of frame height; every band starts with a black line (style-bible §1.2)",
+    "grey":        { "top": 0.875, "fill": "#EAEAEA", "line": 8 },
+    "desk":        { "top": 0.822, "fill": "#9E7100", "line": 8 },
+    "counter":     { "top": 0.839, "fill": "#F1CF91", "line": 6, "front": "#DFAF5F" },
+    "orange_room": { "top": 0.769, "fill": "#EE9815", "line": 6, "baseboard": "#8E430A", "baseboardHeight": 0.025 },
+    "pavement":    { "top": 0.922, "fill": "#EAEAEA", "line": 10 }
+  },
+  "outline": {
+    "color": "#141414",
+    "headRatio": 0.04,
+    "_note": "outline width = 4% of the character's head height (style-bible §5); props use the same absolute width as the character at its default scale"
+  },
+  "fonts": {
+    "video": { "family": "Playpen Sans", "file": "fonts/PlaypenSans-Variable.ttf", "titleWeight": 800, "captionWeight": 700, "capHeightRatio": 0.764 },
+    "headline": { "family": "Archivo", "file": "fonts/Archivo-Variable.ttf", "weight": 900, "width": 125, "capHeightRatio": 0.686 }
+  },
+  "layout": {
+    "_note": "1080p pixel values from style-bible §2 (Era A), x3 from the 360p measurements",
+    "title": { "top": 114, "capHeight": 84 },
+    "badge": { "diameter": 186, "top": 42, "right": 120, "ring": 6, "iconRatio": 0.62 },
+    "safe": { "x": 0.05, "y": 0.05 },
+    "caption": { "noteSize": 50, "statementSize": 60, "labelSize": 34, "stepY": 0.12, "stepX": 0.035, "firstY": 0.27, "firstX": 0.07 },
+    "subtitle": { "size": 40, "bottom": 0.055, "maxChars": 42, "maxLines": 2 }
+  },
+  "character": {
+    "nib": {
+      "skin": "#F2B98C",
+      "hair": "#24385B",
+      "shirt": "#2FB39A",
+      "trousers": "#3B3B48",
+      "cheek": "#F0786A",
+      "shoe": "#141414",
+      "mouth": "#7A2230",
+      "white": "#FFFFFF",
+      "defaultHeight": 0.6,
+      "_defaultHeight_note": "figure height as a fraction of frame height for a full-body shot (reference ~54%, style-bible §5)"
+    }
+  },
+  "pacing": {
+    "popInFrames": 6,
+    "menuZoomFrames": 11,
+    "menuHoldFrames": 14,
+    "wordsPerSecond": 2.6,
+    "scenePad": 0.35,
+    "minScene": 2.5
+  },
+  "badgePalette": ["#FEEE95", "#141414", "#E0AAEE", "#B2B2B2", "#6C431D", "#013672", "#353433", "#FF007D", "#FF6320", "#DEC594", "#04F7FF", "#CBFD93", "#570000", "#3FAE6A", "#2F6FDE", "#F2A900"]
+}

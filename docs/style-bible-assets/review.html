@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Style bible review</title>
+<meta name="claude:search" content="A review board for a measured style analysis of a reference explainer video. It shows annotated frames with pixel measurements beside them, font comparison sheets, a pacing chart, a thumbnail grid breakdown and three original mascot sketches to choose from. Looks like a yellow studio reference binder.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a production binder: plain, exact, owner checks numbers against pictures
+   IDEA: the reference's own flat yellow stage, used as section bands
+   PICTURE: the evidence images themselves, large, with tabs to step through
+   COLOUR and TYPE: stage yellow + ink black + white sheets; Playpen Sans headings (the font we matched), Inter body
+   LAYOUT: tab row per section, one big figure, short caption with what to check */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141210);--ink:light-dark(#141414,#f2efe6);--muted:light-dark(#555,#b9b3a6);--stage:light-dark(#FED042,#3a2f08);--line:light-dark(#e3dfd2,#3a362e);--sheet:light-dark(#fffdf6,#1d1a15)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Playpen Sans",Inter,sans-serif;line-height:1.05;text-wrap:balance;margin:0}
+h1{font-size:clamp(32px,5vw,48px);font-weight:800}
+h2{font-size:clamp(24px,3vw,32px);font-weight:800}
+.band{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+.top{background:var(--stage)}
+.top p{max-width:70ch;margin:.6em 0 0}
+.wrap{max-width:1240px;margin:0 auto}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;padding:12px max(5vw,16px);border-bottom:1px solid var(--line);background:var(--bg)}
+@media(min-width:900px){nav.scroll{position:sticky;top:0;z-index:2}}
+nav a{flex:none;color:var(--ink);text-decoration:none;padding:8px 14px;border-radius:999px;border:1px solid var(--line);font-size:15px}
+nav a:hover,nav a:focus-visible{background:var(--stage);outline:none}
+section{border-bottom:1px solid var(--line)}
+.lead{color:var(--muted);max-width:75ch;margin:.5em 0 1em}
+.tabs{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.tabs button{font:600 14px Inter,sans-serif;min-height:44px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--sheet);color:var(--ink);cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--stage);border-color:transparent}
+.tabs button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+figure{margin:0;background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:10px}
+figure img{display:block;width:100%;height:auto;border-radius:8px;background:#fff}
+figcaption{padding:10px 4px 2px;font-size:15px}
+figcaption b{font-weight:600}
+.check{color:var(--muted);font-size:14px;margin-top:4px}
+.pick{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,520px),1fr));gap:14px}
+code{overflow-wrap:anywhere;font-size:14px}
+footer{color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header class="band top"><div class="wrap">
+<h1>Reference style: measurements to verify</h1>
+<p>Each image was annotated from the pixels by script. Boxes, percentages and hex values are computed, not typed. Compare the boxes with the picture, then check the numbers against <code>docs/style-bible.md</code>. The source video is only 640×360, so sizes are ±1 px (0.3 % of height).</p>
+</div></header>
+<nav class="scroll" aria-label="Sections">
+<a href="#frames">Annotated frames</a><a href="#pacing">Pacing &amp; transitions</a><a href="#fonts">Font picks</a><a href="#thumb">Thumbnail</a><a href="#mascot">Mascot options</a>
+</nav>
+
+<section class="band" id="frames"><div class="wrap">
+<h2>Annotated frames</h2>
+<p class="lead">Magenta = chapter title, blue = badge, green = floor line, orange = caption blocks, thin grey = 5 % graphics-safe frame. The panel on the right lists the measured values.</p>
+<div class="tabs" role="tablist" data-group="frames"></div>
+<figure><img id="frames-img" alt=""><figcaption id="frames-cap"></figcaption></figure>
+</div></section>
+
+<section class="band" id="pacing"><div class="wrap">
+<h2>Pacing &amp; chapter transition</h2>
+<p class="lead">Visual-change events in the first 10 minutes (10 fps frame differencing), and the 0.83 s white-menu zoom between chapters at 0.25 s steps.</p>
+<div class="tabs" role="tablist" data-group="pacing"></div>
+<figure><img id="pacing-img" alt=""><figcaption id="pacing-cap"></figcaption></figure>
+</div></section>
+
+<section class="band" id="fonts"><div class="wrap">
+<h2>Font picks: choose one per role</h2>
+<p class="lead">The reference crop is on top, scaled to the same letter height as the candidates below, and every row renders the same words. IoU = pixel overlap of the glyph shapes; width ×1.00 = same width as the reference. My recommendation: Playpen Sans (titles 800, captions 700) and Archivo Expanded Black for thumbnail headlines.</p>
+<div class="pick">
+<figure><img src="fonts/FONTS_video.png" alt="Reference chapter title and caption crops above renderings in Playpen Sans, Fredoka, Poppins and Comic Neue"><figcaption><b>Video:</b> chapter title (BENZODIAZEPINES, CAFFEINE) and captions (Energized, Motivated)</figcaption></figure>
+<figure><img src="fonts/FONTS_thumbnail.png" alt="Reference thumbnail headline and label crops above renderings in Archivo Expanded, Dela Gothic One, Unbounded, Lexend Giga, Kalam, Itim and Fredoka"><figcaption><b>Thumbnail:</b> headline (EVERY, EFFECTS) and tile label (Benzodiazepines; the source is ~8 px tall, so scores are weak)</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band" id="thumb"><div class="wrap">
+<h2>Thumbnail construction</h2>
+<p class="lead">Grid boxes come from the pixel profiles: 9 columns × 4 rows, circle Ø 66 px, headline band 0–34 px. The reference image is a screenshot that includes YouTube's duration badge.</p>
+<figure><img src="annotated/T1_thumbnail_grid.png" alt="Reference thumbnail with measured grid boxes drawn over the 36 circular tiles and the headline"><figcaption>Check that each blue box sits on a circle and that the magenta box hugs the headline.</figcaption></figure>
+</div></section>
+
+<section class="band" id="mascot"><div class="wrap">
+<h2>Original mascot: pick A, B or C</h2>
+<p class="lead">Each option differs from the reference character in head shape, hair and a signature feature, and uses tube limbs and clothes instead of stick limbs. Details are in <code>docs/character-brief.md</code>.</p>
+<div class="tabs" role="tablist" data-group="mascot"></div>
+<figure><img id="mascot-img" alt=""><figcaption id="mascot-cap"></figcaption></figure>
+</div></section>
+
+<footer class="band"><div class="wrap">Measured 2026-12-07 from the reference files in <code>reference/</code>. Scripts and per-frame data: <code>docs/style-bible-assets/</code>.</div></footer>
+
+<script>
+{
+const G = {
+ frames: [
+  ["A1 · Era A desk", "annotated/A1_eraA_t70_desk_caption.png", "t = 70 s. Title cap 27 px = 7.5 % H, centred at 49.9 %. Badge Ø 62 px at (538,14)–(599,75). Desk line at 82.2 %, fill #9E7100. Stacked caption block.", "Check: the badge box hugs the circle; the green line sits on the desk edge."],
+  ["A2 · caption staircase", "annotated/A2_eraA_t62_caption_staircase.png", "t = 62 s. Three caption blocks stepping down and right (tops 27.2 → 39.7 → 48.6 %). Mixed case, no box or outline.", "Check: each orange box covers exactly one caption line."],
+  ["A4 · accumulation 58–62 s", "annotated/A4_caption_accumulation_t58-62.png", "Three consecutive 2 s frames: captions are added while earlier ones stay put.", "Check: the line from the earlier frame keeps its exact position."],
+  ["A3 · grey floor", "annotated/A3_eraA_t172_floor_callout.png", "t = 172 s. Grey floor line y315 (87.5 %), fill #EAEAEA. Black-fill badge (Nicotine): there is no separate ring, so the 'ring' count reads the whole dark disc.", "Check: the floor line and the red-and-black callout."],
+  ["B1 · Era B", "annotated/B1_eraB_t1660.png", "t = 1660 s. Background #FFCB00. Title is higher (top 6.4 %), badge sits at (557,4)–(619,65).", "Check: the shifted header compared with the Era A frames."],
+  ["B2 · Era B room set", "annotated/B2_eraB_t1120_room.png", "t = 1120 s. Room set with skirting board. Charcoal badge fill.", "The floor line here is detected at x = 8; room sets vary."],
+  ["C1 · Era C", "annotated/C1_eraC_t2700.png", "t = 2700 s. Background #F4BD46. No title and no badge. A large Sentence-case item name above an object.", "Check: the different lettering and the missing header."],
+  ["C2 · era break", "annotated/C2_eraC_start_badgegrid_t2299.png", "t = 2299.5 s. The white grid of all badges that marks the switch to the Era C template.", ""]
+ ],
+ pacing: [
+  ["Pacing, first 10 min", "annotated/P1_pacing_first10min.png", "In chapters: a visual change every 1.7 s (median, IQR 1.1–2.6) and a big change or cut every 6.1 s (IQR 4.0–11.5). Cold open hard cuts at 2.8, 4.6, 9.1, 16.3 and 23.8 s.", "The full event list is in data/cuts_first10min.csv."],
+  ["Chapter transition", "annotated/A5_chapter_transition_t192-197.png", "Nicotine → Alcohol at 0.25 s steps: hard cut to the white menu (194.75), zoom into Alcohol, hard cut into the definition shot (195.5).", "Check: no fade and no outro before the cut."],
+  ["Chapter menu", "annotated/A6_chapter_menu_t287.png", "The white 2×6 menu of the era's 12 badges, shown at every chapter change.", ""]
+ ],
+ mascot: [
+  ["A · Nib", "mascots/option_A.png", "Squircle head, navy slab hair with a straight fringe, solid capsule eyes, signature coral cheek dots, teal tee.", "Strength: clean at thumbnail size. Risk: fewer eye states."],
+  ["B · Ozzy", "mascots/option_B.png", "Wide horizontal oval head, three-spike orange crest, lidded white eyes, signature headphones around the neck.", "Strength: the strongest silhouette. Risk: keep the default lids open (the reference uses half-lids a lot)."],
+  ["C · Pebble", "mascots/option_C.png", "Gumdrop head, red beanie with pompom (no visible hair), dot eyes with bar brows, signature striped scarf.", "Strength: the most ownable colour block. Risk: light skin plus off-white shirt is close to the reference's cream, so change the shirt colour."]
+ ]
+};
+const esc = s => String(s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function show(g, i) {
+  const [lab, src, cap, chk] = G[g][i];
+  const img = document.getElementById(g + "-img");
+  img.src = src; img.alt = lab + ": " + cap;
+  document.getElementById(g + "-cap").innerHTML = "<b>" + esc(lab) + ".</b> " + esc(cap) + (chk ? '<div class="check">' + esc(chk) + "</div>" : "");
+  document.querySelectorAll('[data-group="' + g + '"] button').forEach((b, j) => b.setAttribute("aria-selected", j === i));
+}
+for (const g of Object.keys(G)) {
+  const box = document.querySelector('[data-group="' + g + '"]');
+  box.innerHTML = G[g].map((x, i) => '<button role="tab" id="tab-' + g + '-' + i + '" data-i="' + i + '">' + esc(x[0]) + "</button>").join("");
+  box.addEventListener("click", e => { const b = e.target.closest("button"); if (b) show(g, +b.dataset.i); });
+  box.addEventListener("keydown", e => {
+    if (e.key !== "ArrowRight" && e.key !== "ArrowLeft") return;
+    const bs = [...box.querySelectorAll("button")]; let i = bs.indexOf(document.activeElement); if (i < 0) return;
+    i = (i + (e.key === "ArrowRight" ? 1 : bs.length - 1)) % bs.length; bs[i].focus(); show(g, i);
+  });
+  show(g, 0);
+}
+}
+</script>
+</body>
+</html>

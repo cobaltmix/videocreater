@@ -1,0 +1,13 @@
+[project]
+name = "my-video-audio"
+version = "0.1.0"
+description = "Narration (Kokoro TTS + Whisper check) and audio mix for the video pipeline"
+requires-python = ">=3.12"
+dependencies = [
+    "faster-whisper==1.2.1",
+    "kokoro-onnx==0.6.1",
+    "numpy>=2.5.5",
+    "pyloudnorm>=0.2.0",
+    "scipy>=1.18.1",
+    "soundfile>=0.14.0",
+]
