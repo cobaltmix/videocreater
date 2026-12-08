@@ -41,7 +41,7 @@ Specs: `docs/style-bible.md` (look and pacing; §10 = the owner's v2 rules), `do
 Tools the skills use:
 - `npm run video -- usage | suggest` (repeat log, least-recently-used assets), `validate`, `qa` (every automatic v2 rule; exit 1 on failure).
 - `npm run art -- prepare | queue | sheets | review | reset` (provider in `config/art.json`; deterministic, so a rejection means fixing the generator; after 3 rounds an asset stays in `assets/library/FLAGGED.md`).
-- Audio (Python env: `uv sync` once; models in `models/`, `uv run scripts/voice.py setup` checks or downloads them):
+- Audio (Python env: `uv sync` once; models in `models/`, `uv run scripts/voice.py setup` checks or downloads them; music and SFX are synthesised, not committed: `uv run pipeline/music.py`, `node pipeline/sfx.mjs`):
   - `npm run video -- tts` runs `scripts/voice.py`: local Kokoro (default `am_liam` 1.0, owner pick 2026-12-08), pronunciations from `data/pronunciations.json`, a clip cache keyed by text hash (`assets/audio/<id>/<hash>.wav`), a Whisper check against the script (3 attempts, then flagged in `videos/<id>/voice-report.json`), trimmed silence, scene/chapter pauses (`audio.pauses`), durations and per-word timings written back.
   - `npm run video -- mix` runs `scripts/mix.py`: equal-loudness narration, music ducked `audio.bedBelowVoice` dB under the voice (default 20), sparse SFX, master at −14 LUFS / TP ≤ −1.5 dBTP → `audio.mix`. `validate` and `qa` fail when the mix is stale.
   - `npm run video -- captions` → `out/<id>.srt` / `.vtt`. Voice audition: `uv run scripts/voice.py audition` → `out/voices/all/index.html`.
