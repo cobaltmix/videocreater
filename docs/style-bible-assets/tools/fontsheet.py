@@ -66,7 +66,7 @@ def build(out, title, groups):
     print(out, c.size)
 
 
-T = "/home/cobalt/my-video/reference/examplethumbnail.png"
+T = str(__import__("pathlib").Path(__file__).resolve().parents[3] / "reference/examplethumbnail.png")
 Y = (254, 208, 66)
 PP, FR, PO, CN = F + "PlaypenSans[wght].ttf", F + "Fredoka[wdth,wght].ttf", F + "Poppins-ExtraBold.ttf", F + "ComicNeue-Bold.ttf"
 build(f"{S}/typo/FONTS_video.png", "Video lettering: chapter title (top) and caption (bottom), 3 closest open-license fonts", [

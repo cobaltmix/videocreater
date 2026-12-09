@@ -8,6 +8,12 @@ Entry format: date, source (owner feedback / analytics / experiment), the lesson
 
 <!-- Add entries below, newest first. -->
 
+## 2026-12-08: Owner decisions from the goal-setting session
+- Source: owner answers (full table: `docs/DESIGN.md` §10).
+- Lesson: 8–20 min videos, 1 per week; four niches; titles vary per topic; owner gates only the topic; manual upload.
+- **Rule 5 changed**: a background may not appear in two back-to-back sequences, but may return later in the video (replaces "no background in more than one sequence"). The other Rule 5 limits stay.
+- **Rule 8 changed**: the reviewer agents are retired except the fact-checker; stages self-check their rubric, plus the automatic `qa`/`measure` checks and one contact sheet.
+
 ## 2026-12-08: Owner decision: house voice is am_liam at speed 1.0
 - Source: owner feedback ("I like liam@1.00").
 - Lesson: narration uses Kokoro voice **am_liam** at speed **1.0** (schema default in `src/schema.ts`). This replaces the interim default am_michael at 1.1 in Rule 7 below. Male, as Rule 7 asks.

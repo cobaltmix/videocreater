@@ -1,7 +1,7 @@
 # videocreater
 
-Long "Every X Explained" compilation videos for YouTube. **Phase: architecture.** The goals, tools and
-approach are being decided again; `main` holds the docs and decided assets, and no implementation yet.
+Long "Every X Explained" compilation videos for YouTube. **Phase: porting.** The goals are decided
+(`docs/DESIGN.md` §10, 2026-12-08); the first build from `first-cut` is ported to `main` and is cleaned up step by step.
 
 ## Start here
 
@@ -21,17 +21,25 @@ salvaged, the problems found and the open questions. Record architecture decisio
   fonts with their OFL licences.
 - `reference/`: reference material. Footage (`*.mp4`) is git-ignored.
 
-## The `first-cut` branch
+## Pipeline
 
-`first-cut` holds the complete first build: Remotion template, procedural art, audio scripts, agent skills and
-reviewer agents. Docs on `main` still name its files (`src/schema.ts`, `pipeline/...`); read them with
-`git show first-cut:<path>`. Don't merge it back; port what DESIGN.md decides to keep.
+Run one video with `/make-video` (`.claude/skills/make-video/SKILL.md`): stage skills in `.claude/skills/`, state in
+`out/<slug>/state.json`. The only agent is `.claude/agents/fact-checker.md`; every other stage self-checks its rubric
+(`docs/rubrics/`) plus the automatic checks (`npm run video -- qa | measure`). Tools: `npm run video -- <cmd>`
+(`pipeline/video.ts`), `npm run art -- <cmd>` (`pipeline/art.ts`), audio via `uv run scripts/voice.py|mix.py`.
+Data model: `src/schema.ts` → `videos/video.schema.json`. Before editing `src/` (Remotion), read the matching
+vendored skill in `.agents/skills/remotion-*/SKILL.md`; they are not auto-loaded, to save tokens.
+
+## Token budget
+
+The owner counts Claude tokens per video. Default model is Sonnet (`.claude/settings.json`); `find-ideas` and
+`write-script` run on Opus. Read files in parts (grep, offset/limit) instead of whole; view contact sheets, never
+frame-by-frame; don't spawn agents beyond the fact-checker; keep replies short.
 
 ## Docs rules
 
 - Owner feedback and analytics go in `docs/lessons.md`, dated, with evidence. Don't edit a playbook to match one result.
 - Playbook claims carry a source URL. Mark anything unsourced **[Opinion]** or **[Unverified]**.
-- `docs/playbook/niche-analysis.md` was built without `reference/niche.md`; redo it once that file exists.
 
 ## Baseline for new code
 

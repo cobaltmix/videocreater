@@ -1,0 +1,4154 @@
+{
+  "$schema": "../video.schema.json",
+  "id": "every-useless-body-part-test",
+  "title": "Every \"Useless\" Body Part Evolution Left Behind",
+  "thumbnail": {
+    "headline": "Not so useless",
+    "red": [
+      "useless"
+    ]
+  },
+  "openingCard": {
+    "enabled": true,
+    "seconds": 2
+  },
+  "coldOpen": [
+    {
+      "id": "c-leftovers",
+      "narration": "Your body still carries parts from ancestors who needed them.",
+      "set": {
+        "kind": "room",
+        "room": "bedroom",
+        "cam": "wide"
+      },
+      "nib": {
+        "pose": "present",
+        "face": "neutral",
+        "x": 0.5
+      },
+      "beats": [
+        {
+          "cue": "body",
+          "nib": {
+            "face": "happy"
+          }
+        },
+        {
+          "cue": "parts",
+          "caption": {
+            "text": "ancestor leftovers",
+            "red": [
+              "leftovers"
+            ]
+          }
+        },
+        {
+          "cue": "ancestors",
+          "add": [
+            {
+              "name": "skull",
+              "x": 0.8,
+              "y": 0.45,
+              "size": 0.18,
+              "enter": "pop"
+            }
+          ]
+        },
+        {
+          "cue": "needed",
+          "fx": [
+            {
+              "type": "sparkle",
+              "target": "skull"
+            }
+          ]
+        }
+      ],
+      "audio": "audio/every-useless-body-part-test/addb6a4aeec85b47.wav",
+      "duration": 3.138,
+      "words": [
+        [
+          "Your",
+          0,
+          0.18
+        ],
+        [
+          "body",
+          0.18,
+          0.44
+        ],
+        [
+          "still",
+          0.44,
+          0.7
+        ],
+        [
+          "carries",
+          0.7,
+          1.08
+        ],
+        [
+          "parts",
+          1.08,
+          1.38
+        ],
+        [
+          "from",
+          1.38,
+          1.66
+        ],
+        [
+          "ancestors",
+          1.66,
+          2.04
+        ],
+        [
+          "who",
+          2.04,
+          2.42
+        ],
+        [
+          "needed",
+          2.42,
+          2.62
+        ],
+        [
+          "them.",
+          2.62,
+          2.88
+        ]
+      ]
+    },
+    {
+      "id": "c-teeth",
+      "narration": "Teeth your jaw may have no room for.",
+      "set": {
+        "kind": "room",
+        "room": "bedroom",
+        "cam": "close"
+      },
+      "nib": {
+        "pose": "hold_right",
+        "face": "worried",
+        "x": 0.42,
+        "framing": "waist",
+        "hold": {
+          "r": "tooth"
+        }
+      },
+      "beats": [
+        {
+          "cue": "jaw",
+          "fx": [
+            {
+              "type": "sweat"
+            }
+          ]
+        },
+        {
+          "cue": "room",
+          "caption": {
+            "text": "no room",
+            "red": [
+              "no"
+            ]
+          },
+          "clear": true
+        },
+        {
+          "cue": "for",
+          "nib": {
+            "framing": "face",
+            "face": "shocked"
+          }
+        }
+      ],
+      "audio": "audio/every-useless-body-part-test/5d70227663dac3d4.wav",
+      "duration": 2.183,
+      "words": [
+        [
+          "Teeth",
+          0,
+          0.3
+        ],
+        [
+          "your",
+          0.3,
+          0.42
+        ],
+        [
+          "jaw",
+          0.42,
+          0.74
+        ],
+        [
+          "may",
+          0.74,
+          0.94
+        ],
+        [
+          "have",
+          0.94,
+          1.14
+        ],
+        [
+          "no",
+          1.14,
+          1.36
+        ],
+        [
+          "room",
+          1.36,
+          1.6
+        ],
+        [
+          "for.",
+          1.6,
+          1.9
+        ]
+      ]
+    },
+    {
+      "id": "c-ears",
+      "narration": "Muscles built to swivel your ears.",
+      "set": {
+        "kind": "room",
+        "room": "park",
+        "cam": "wide"
+      },
+      "nib": {
+        "pose": "hands_on_head",
+        "face": "confused",
+        "x": 0.3
+      },
+      "beats": [
+        {
+          "cue": "Muscles",
+          "add": [
+            {
+              "name": "cat",
+              "x": 0.74,
+              "y": 0.8,
+              "size": 0.22,
+              "enter": "slide_left"
+            }
+          ]
+        },
+        {
+          "cue": "swivel",
+          "fx": [
+            {
+              "type": "motion",
+              "target": "cat"
+            }
+          ],
+          "caption": {
+            "text": "ear-swivel muscles",
+            "red": [
+              "ear-swivel"
+            ]
+          }
+        },
+        {
+          "cue": "ears",
+          "nib": {
+            "pose": "point_right",
+            "face": "laugh"
+          }
+        }
+      ],
+      "audio": "audio/every-useless-body-part-test/7d54a269f8336485.wav",
+      "duration": 2.234,
+      "words": [
+        [
+          "Muscles",
+          0,
+          0.5
+        ],
+        [
+          "built",
+          0.5,
+          0.68
+        ],
+        [
+          "to",
+          0.68,
+          0.92
+        ],
+        [
+          "swivel",
+          0.92,
+          1.36
+        ],
+        [
+          "your",
+          1.36,
+          1.5
+        ],
+        [
+          "ears.",
+          1.5,
+          1.82
+        ]
+      ]
+    },
+    {
+      "id": "c-wrist",
+      "narration": "A wrist tendon plenty of people don't even have.",
+      "set": {
+        "kind": "room",
+        "room": "park",
+        "cam": "medium"
+      },
+      "nib": {
+        "pose": "hold_right",
+        "face": "confused",
+        "x": 0.22,
+        "framing": "waist",
+        "hold": {
+          "r": "magnifier"
+        }
+      },
+      "beats": [
+        {
+          "cue": "wrist",
+          "caption": {
+            "text": "missing tendon",
+            "red": [
+              "missing"
+            ]
+          },
+          "clear": true
+        },
+        {
+          "cue": "plenty",
+          "fx": [
+            {
+              "type": "exclaim"
+            }
+          ],
+          "nib": {
+            "face": "shocked"
+          }
+        },
+        {
+          "cue": "have",
+          "nib": {
+            "pose": "shrug",
+            "hold": {}
+          },
+          "fx": [
+            {
+              "type": "question"
+            }
+          ],
+          "clear": true
+        }
+      ],
+      "audio": "audio/every-useless-body-part-test/0e1a0700ddbd02b6.wav",
+      "duration": 2.735,
+      "words": [
+        [
+          "A",
+          0,
+          0.14
+        ],
+        [
+          "wrist",
+          0.14,
+          0.38
+        ],
+        [
+          "tendon",
+          0.38,
+          0.78
+        ],
+        [
+          "plenty",
+          0.78,
+          1.08
+        ],
+        [
+          "of",
+          1.08,
+          1.34
+        ],
+        [
+          "people",
+          1.34,
+          1.58
+        ],
+        [
+          "don't",
+          1.58,
+          1.9
+        ],
+        [
+          "even",
+          1.9,
+          2.04
+        ],
+        [
+          "have.",
+          2.04,
+          2.4
+        ]
+      ]
+    },
+    {
+      "id": "c-list",
+      "narration": "Here's every \"useless\" body part, from your teeth to your gut.",
+      "set": {
+        "kind": "room",
+        "room": "park",
+        "cam": "close"
+      },
+      "nib": {
+        "pose": "hold_both",
+        "face": "happy",
+        "x": 0.24,
+        "framing": "waist",
+        "hold": {
+          "both": "map"
+        }
+      },
+      "beats": [
+        {
+          "cue": "every",
+          "add": [
+            {
+              "name": "tooth",
+              "x": 0.5,
+              "y": 0.42,
+              "size": 0.18
+            }
+          ]
+        },
+        {
+          "cue": "useless",
+          "caption": {
+            "text": "every \"useless\" part",
+            "red": [
+              "useless"
+            ],
+            "x": 0.6,
+            "y": 0.69
+          }
+        },
+        {
+          "cue": "teeth",
+          "nib": {
+            "face": "laugh"
+          }
+        },
+        {
+          "cue": "gut",
+          "nib": {
+            "face": "excited",
+            "hold": {
+              "both": {
+                "name": "map",
+                "variant": "b"
+              }
+            }
+          }
+        }
+      ],
+      "audio": "audio/every-useless-body-part-test/7ce45091cddca177.wav",
+      "duration": 3.202,
+      "words": [
+        [
+          "Here's",
+          0,
+          0.36
+        ],
+        [
+          "every",
+          0.36,
+          0.62
+        ],
+        [
+          "\"useless\"",
+          0.62,
+          1.04
+        ],
+        [
+          "body",
+          1.04,
+          1.38
+        ],
+        [
+          "part,",
+          1.38,
+          1.7
+        ],
+        [
+          "from",
+          1.7,
+          2
+        ],
+        [
+          "your",
+          2,
+          2.14
+        ],
+        [
+          "teeth",
+          2.14,
+          2.36
+        ],
+        [
+          "to",
+          2.36,
+          2.58
+        ],
+        [
+          "your",
+          2.58,
+          2.66
+        ],
+        [
+          "gut.",
+          2.66,
+          2.9
+        ]
+      ]
+    },
+    {
+      "id": "c-thirty",
+      "narration": "The last one evolved in mammals more than thirty separate times.",
+      "set": {
+        "kind": "room",
+        "room": "bathroom",
+        "cam": "wide"
+      },
+      "nib": {
+        "pose": "point_right",
+        "face": "excited",
+        "x": 0.2
+      },
+      "beats": [
+        {
+          "cue": "last",
+          "add": [
+            {
+              "name": "appendix",
+              "x": 0.5,
+              "y": 0.42,
+              "size": 0.33,
+              "focus": true
+            }
+          ]
+        },
+        {
+          "cue": "mammals",
+          "add": [
+            {
+              "name": "cow",
+              "x": 0.64,
+              "y": 0.76,
+              "size": 0.24,
+              "enter": "drop"
+            }
+          ]
+        },
+        {
+          "cue": "thirty",
+          "caption": {
+            "text": "30+ times",
+            "red": [
+              "30+"
+            ]
+          }
+        },
+        {
+          "cue": "separate",
+          "add": [
+            {
+              "name": "dog",
+              "x": 0.84,
+              "y": 0.78,
+              "size": 0.2,
+              "enter": "drop"
+            }
+          ]
+        },
+        {
+          "cue": "times",
+          "fx": [
+            {
+              "type": "exclaim"
+            }
+          ],
+          "nib": {
+            "pose": "jump",
+            "face": "shocked"
+          }
+        }
+      ],
+      "audio": "audio/every-useless-body-part-test/d733692549d78561.wav",
+      "duration": 3.433,
+      "words": [
+        [
+          "The",
+          0,
+          0.14
+        ],
+        [
+          "last",
+          0.14,
+          0.38
+        ],
+        [
+          "one",
+          0.38,
+          0.56
+        ],
+        [
+          "evolved",
+          0.56,
+          0.92
+        ],
+        [
+          "in",
+          0.92,
+          1.14
+        ],
+        [
+          "mammals",
+          1.14,
+          1.56
+        ],
+        [
+          "more",
+          1.56,
+          1.88
+        ],
+        [
+          "than",
+          1.88,
+          2.06
+        ],
+        [
+          "thirty",
+          2.06,
+          2.38
+        ],
+        [
+          "separate",
+          2.38,
+          2.62
+        ],
+        [
+          "times.",
+          2.62,
+          3.14
+        ]
+      ]
+    },
+    {
+      "id": "c-mouth",
+      "narration": "Let's start in your mouth.",
+      "set": {
+        "kind": "room",
+        "room": "bathroom",
+        "cam": "medium"
+      },
+      "nib": {
+        "pose": "hold_right",
+        "face": "happy",
+        "x": 0.4,
+        "framing": "waist",
+        "hold": {
+          "r": "toothbrush"
+        }
+      },
+      "beats": [
+        {
+          "cue": "start",
+          "fx": [
+            {
+              "type": "sparkle",
+              "target": "nib",
+              "dur": 0.6
+            }
+          ]
+        },
+        {
+          "cue": "mouth",
+          "nib": {
+            "face": "laugh"
+          },
+          "fx": [
+            {
+              "type": "sparkle"
+            }
+          ],
+          "caption": {
+            "text": "start: the mouth",
+            "red": [
+              "mouth"
+            ]
+          }
+        }
+      ],
+      "audio": "audio/every-useless-body-part-test/a328b8c0c638dbce.wav",
+      "duration": 1.554,
+      "words": [
+        [
+          "Let's",
+          0,
+          0.4
+        ],
+        [
+          "start",
+          0.4,
+          0.58
+        ],
+        [
+          "in",
+          0.58,
+          0.72
+        ],
+        [
+          "your",
+          0.72,
+          0.82
+        ],
+        [
+          "mouth.",
+          0.82,
+          1.14
+        ]
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "wisdom-teeth",
+      "title": "Wisdom Teeth",
+      "icon": "tooth",
+      "color": "#FFD166",
+      "scenes": [
+        {
+          "id": "wt-arrive",
+          "narration": "Wisdom teeth. They're the last teeth to arrive, usually in your teens or early twenties.",
+          "set": {
+            "kind": "room",
+            "room": "classroom",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "point_left",
+            "face": "happy",
+            "x": 0.86
+          },
+          "build": {
+            "kind": "timeline",
+            "x": 0.4,
+            "y": 0.56,
+            "scale": 0.74,
+            "min": 0,
+            "max": 30,
+            "marks": [
+              {
+                "at": 10,
+                "label": "age 10"
+              },
+              {
+                "at": 20,
+                "label": "age 20"
+              },
+              {
+                "at": 30,
+                "label": "age 30"
+              }
+            ],
+            "zone": {
+              "from": 13,
+              "to": 23,
+              "label": "wisdom teeth"
+            }
+          },
+          "beats": [
+            {
+              "cue": "Wisdom",
+              "caption": {
+                "text": "wisdom teeth",
+                "red": [
+                  "wisdom"
+                ]
+              }
+            },
+            {
+              "cue": "last",
+              "step": 2
+            },
+            {
+              "cue": "arrive",
+              "step": 3
+            },
+            {
+              "cue": "teens",
+              "step": 4,
+              "caption": {
+                "text": "teens to early 20s",
+                "red": [
+                  "teens"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "twenties",
+              "step": 5,
+              "nib": {
+                "pose": "thumbs_up"
+              }
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/9fd3c06e2df09328.wav",
+          "duration": 4.764,
+          "words": [
+            [
+              "Wisdom",
+              0,
+              0.36
+            ],
+            [
+              "teeth.",
+              0.36,
+              0.68
+            ],
+            [
+              "They're",
+              1.02,
+              1.08
+            ],
+            [
+              "the",
+              1.08,
+              1.18
+            ],
+            [
+              "last",
+              1.18,
+              1.44
+            ],
+            [
+              "teeth",
+              1.44,
+              1.7
+            ],
+            [
+              "to",
+              1.7,
+              1.92
+            ],
+            [
+              "arrive,",
+              1.92,
+              2.28
+            ],
+            [
+              "usually",
+              2.6,
+              2.8
+            ],
+            [
+              "in",
+              2.8,
+              3.04
+            ],
+            [
+              "your",
+              3.04,
+              3.16
+            ],
+            [
+              "teens",
+              3.16,
+              3.48
+            ],
+            [
+              "or",
+              3.48,
+              3.78
+            ],
+            [
+              "early",
+              3.78,
+              4.06
+            ],
+            [
+              "twenties.",
+              4.06,
+              4.54
+            ]
+          ]
+        },
+        {
+          "id": "wt-stuck",
+          "narration": "Sometimes there's no room left, so they get stuck behind the tooth in front.",
+          "set": {
+            "kind": "room",
+            "room": "doctor",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "sit_chair",
+            "face": "worried",
+            "x": 0.22
+          },
+          "props": [
+            {
+              "name": "tooth",
+              "x": 0.47,
+              "y": 0.6,
+              "size": 0.2,
+              "focus": true
+            }
+          ],
+          "beats": [
+            {
+              "cue": "room",
+              "fx": [
+                {
+                  "type": "sweat"
+                }
+              ]
+            },
+            {
+              "cue": "stuck",
+              "add": [
+                {
+                  "name": "tooth",
+                  "x": 0.56,
+                  "y": 0.6,
+                  "size": 0.19,
+                  "id": "tooth2",
+                  "variant": "b",
+                  "rot": 28,
+                  "enter": "drop"
+                }
+              ],
+              "caption": {
+                "text": "stuck behind",
+                "red": [
+                  "stuck"
+                ]
+              }
+            },
+            {
+              "cue": "front",
+              "nib": {
+                "framing": "waist",
+                "face": "crying"
+              }
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/17a6d68e77fb1e93.wav",
+          "duration": 3.965,
+          "words": [
+            [
+              "Sometimes",
+              0,
+              0.46
+            ],
+            [
+              "there's",
+              0.46,
+              0.82
+            ],
+            [
+              "no",
+              0.82,
+              1.02
+            ],
+            [
+              "room",
+              1.02,
+              1.22
+            ],
+            [
+              "left,",
+              1.22,
+              1.54
+            ],
+            [
+              "so",
+              1.54,
+              1.92
+            ],
+            [
+              "they",
+              1.92,
+              2.04
+            ],
+            [
+              "get",
+              2.04,
+              2.18
+            ],
+            [
+              "stuck",
+              2.18,
+              2.46
+            ],
+            [
+              "behind",
+              2.46,
+              2.8
+            ],
+            [
+              "the",
+              2.8,
+              2.96
+            ],
+            [
+              "tooth",
+              2.96,
+              3.2
+            ],
+            [
+              "in",
+              3.2,
+              3.42
+            ],
+            [
+              "front.",
+              3.42,
+              3.64
+            ]
+          ]
+        },
+        {
+          "id": "wt-odd",
+          "narration": "One study found something odd.",
+          "set": {
+            "kind": "room",
+            "room": "doctor",
+            "cam": "medium"
+          },
+          "nib": {
+            "pose": "hold_both",
+            "face": "confused",
+            "x": 0.45,
+            "framing": "waist",
+            "hold": {
+              "both": "newspaper"
+            }
+          },
+          "beats": [
+            {
+              "cue": "study",
+              "nib": {
+                "face": "shocked"
+              }
+            },
+            {
+              "cue": "odd",
+              "fx": [
+                {
+                  "type": "question"
+                }
+              ],
+              "caption": {
+                "text": "an odd finding",
+                "red": [
+                  "odd"
+                ]
+              },
+              "clear": true
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/cb40614a09228fb4.wav",
+          "duration": 2.004,
+          "words": [
+            [
+              "One",
+              0,
+              0.26
+            ],
+            [
+              "study",
+              0.26,
+              0.54
+            ],
+            [
+              "found",
+              0.54,
+              0.9
+            ],
+            [
+              "something",
+              0.9,
+              1.28
+            ],
+            [
+              "odd.",
+              1.28,
+              1.6
+            ]
+          ]
+        },
+        {
+          "id": "wt-jaws",
+          "narration": "People missing wisdom teeth also had smaller jaws and smaller faces.",
+          "set": {
+            "kind": "room",
+            "room": "office",
+            "cam": "wide"
+          },
+          "build": {
+            "kind": "compare",
+            "variant": "split",
+            "x": 0.5,
+            "y": 0.63,
+            "scale": 0.84,
+            "left": {
+              "label": "has wisdom teeth",
+              "nib": {
+                "pose": "stand",
+                "face": "happy"
+              }
+            },
+            "right": {
+              "label": "missing some",
+              "nib": {
+                "pose": "shrug",
+                "face": "shocked"
+              },
+              "value": 0.78
+            }
+          },
+          "beats": [
+            {
+              "cue": "missing",
+              "step": 2
+            },
+            {
+              "cue": "jaws",
+              "step": 3,
+              "caption": {
+                "text": "fewer teeth, smaller face",
+                "red": [
+                  "smaller"
+                ]
+              }
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/ca6848f3d540d4c0.wav",
+          "duration": 4.032,
+          "words": [
+            [
+              "People",
+              0,
+              0.28
+            ],
+            [
+              "missing",
+              0.28,
+              0.56
+            ],
+            [
+              "wisdom",
+              0.56,
+              0.9
+            ],
+            [
+              "teeth",
+              0.9,
+              1.26
+            ],
+            [
+              "also",
+              1.26,
+              1.62
+            ],
+            [
+              "had",
+              1.62,
+              1.9
+            ],
+            [
+              "smaller",
+              1.9,
+              2.28
+            ],
+            [
+              "jaws",
+              2.28,
+              2.64
+            ],
+            [
+              "and",
+              2.64,
+              2.94
+            ],
+            [
+              "smaller",
+              2.94,
+              3.26
+            ],
+            [
+              "faces.",
+              3.26,
+              3.6
+            ]
+          ]
+        },
+        {
+          "id": "wt-trend",
+          "narration": "The researchers think evolution may be nudging us toward fewer, smaller teeth. From your mouth to your skin.",
+          "set": {
+            "kind": "room",
+            "room": "office",
+            "cam": "medium"
+          },
+          "nib": {
+            "pose": "think",
+            "face": "neutral",
+            "x": 0.84,
+            "framing": "waist"
+          },
+          "build": {
+            "kind": "meter",
+            "variant": "bar",
+            "x": 0.58,
+            "y": 0.47,
+            "scale": 0.44,
+            "levels": [
+              0.9,
+              0.6,
+              0.35
+            ],
+            "label": "teeth"
+          },
+          "beats": [
+            {
+              "cue": "evolution",
+              "step": 2,
+              "nib": {
+                "pose": "point_left"
+              }
+            },
+            {
+              "cue": "fewer",
+              "step": 3,
+              "caption": {
+                "text": "fewer, smaller teeth",
+                "red": [
+                  "fewer"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "skin",
+              "nib": {
+                "pose": "thumbs_up",
+                "face": "happy"
+              },
+              "caption": {
+                "text": "next: skin",
+                "red": [
+                  "skin"
+                ]
+              },
+              "clear": true
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/53b791d9ea4fe0fd.wav",
+          "duration": 5.557,
+          "words": [
+            [
+              "The",
+              0,
+              0.14
+            ],
+            [
+              "researchers",
+              0.14,
+              0.48
+            ],
+            [
+              "think",
+              0.48,
+              0.9
+            ],
+            [
+              "evolution",
+              0.9,
+              1.36
+            ],
+            [
+              "may",
+              1.36,
+              1.7
+            ],
+            [
+              "be",
+              1.7,
+              1.84
+            ],
+            [
+              "nudging",
+              1.84,
+              2.16
+            ],
+            [
+              "us",
+              2.16,
+              2.32
+            ],
+            [
+              "toward",
+              2.32,
+              2.58
+            ],
+            [
+              "fewer,",
+              2.58,
+              2.94
+            ],
+            [
+              "smaller",
+              3.1,
+              3.44
+            ],
+            [
+              "teeth.",
+              3.44,
+              3.8
+            ],
+            [
+              "From",
+              4.18,
+              4.3
+            ],
+            [
+              "your",
+              4.3,
+              4.44
+            ],
+            [
+              "mouth",
+              4.44,
+              4.68
+            ],
+            [
+              "to",
+              4.68,
+              4.9
+            ],
+            [
+              "your",
+              4.9,
+              5
+            ],
+            [
+              "skin.",
+              5,
+              5.22
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "goosebumps",
+      "title": "Goosebumps",
+      "icon": "snowflake",
+      "color": "#3D5A80",
+      "scenes": [
+        {
+          "id": "gb-cold",
+          "narration": "Goosebumps. When you're cold, tiny skin muscles squeeze, and bumps pop up.",
+          "set": {
+            "kind": "room",
+            "room": "street@night",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "shiver",
+            "face": "scared",
+            "x": 0.26
+          },
+          "props": [
+            {
+              "name": "snowflake",
+              "x": 0.86,
+              "y": 0.26,
+              "size": 0.14
+            }
+          ],
+          "beats": [
+            {
+              "cue": "Goosebumps",
+              "caption": {
+                "text": "goosebumps",
+                "red": [
+                  "goosebumps"
+                ]
+              }
+            },
+            {
+              "cue": "cold",
+              "fx": [
+                {
+                  "type": "shake",
+                  "dur": 1
+                }
+              ]
+            },
+            {
+              "cue": "squeeze",
+              "add": [
+                {
+                  "name": "skin",
+                  "x": 0.72,
+                  "y": 0.6,
+                  "size": 0.3,
+                  "id": "skin",
+                  "focus": true
+                }
+              ],
+              "fx": [
+                {
+                  "type": "shake",
+                  "target": "skin",
+                  "dur": 0.8
+                }
+              ],
+              "caption": {
+                "text": "tiny muscles squeeze",
+                "red": [
+                  "squeeze"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "bumps",
+              "fx": [
+                {
+                  "type": "exclaim",
+                  "target": "skin"
+                },
+                {
+                  "type": "shake",
+                  "target": "skin",
+                  "dur": 0.6
+                }
+              ],
+              "nib": {
+                "pose": "jump",
+                "face": "shocked"
+              },
+              "clear": true
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/ca472878af1e9863.wav",
+          "duration": 3.756,
+          "words": [
+            [
+              "Goosebumps.",
+              0,
+              0.54
+            ],
+            [
+              "When",
+              0.54,
+              0.68
+            ],
+            [
+              "you're",
+              0.68,
+              0.84
+            ],
+            [
+              "cold,",
+              0.84,
+              1.12
+            ],
+            [
+              "tiny",
+              1.36,
+              1.46
+            ],
+            [
+              "skin",
+              1.46,
+              1.82
+            ],
+            [
+              "muscles",
+              1.82,
+              2.14
+            ],
+            [
+              "squeeze,",
+              2.14,
+              2.5
+            ],
+            [
+              "and",
+              2.5,
+              2.8
+            ],
+            [
+              "bumps",
+              2.8,
+              3.04
+            ],
+            [
+              "pop",
+              3.04,
+              3.28
+            ],
+            [
+              "up.",
+              3.28,
+              3.52
+            ]
+          ]
+        },
+        {
+          "id": "gb-fur",
+          "narration": "On a furry animal, that might help keep the cold out.",
+          "set": {
+            "kind": "room",
+            "room": "street@night",
+            "cam": "medium"
+          },
+          "nib": {
+            "pose": "hold_both",
+            "face": "happy",
+            "x": 0.3,
+            "framing": "waist",
+            "hold": {
+              "both": "cat"
+            }
+          },
+          "build": {
+            "kind": "meter",
+            "variant": "thermometer",
+            "x": 0.47,
+            "y": 0.45,
+            "scale": 0.42,
+            "levels": [
+              0.3,
+              0.8
+            ]
+          },
+          "beats": [
+            {
+              "cue": "furry",
+              "fx": [
+                {
+                  "type": "hearts",
+                  "dur": 1.2
+                }
+              ]
+            },
+            {
+              "cue": "cold",
+              "step": 2,
+              "caption": {
+                "text": "keeps cold out?",
+                "red": [
+                  "cold"
+                ]
+              },
+              "clear": true
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/70fd811892c3e6ac.wav",
+          "duration": 2.861,
+          "words": [
+            [
+              "On",
+              0,
+              0.12
+            ],
+            [
+              "a",
+              0.12,
+              0.26
+            ],
+            [
+              "furry",
+              0.26,
+              0.5
+            ],
+            [
+              "animal,",
+              0.5,
+              0.94
+            ],
+            [
+              "that",
+              1.2,
+              1.28
+            ],
+            [
+              "might",
+              1.28,
+              1.44
+            ],
+            [
+              "help",
+              1.44,
+              1.64
+            ],
+            [
+              "keep",
+              1.64,
+              1.88
+            ],
+            [
+              "the",
+              1.88,
+              2.02
+            ],
+            [
+              "cold",
+              2.02,
+              2.28
+            ],
+            [
+              "out.",
+              2.28,
+              2.58
+            ]
+          ]
+        },
+        {
+          "id": "gb-you",
+          "narration": "On you, it doesn't seem to do much.",
+          "set": {
+            "kind": "room",
+            "room": "street@night",
+            "cam": "close"
+          },
+          "nib": {
+            "pose": "shrug",
+            "face": "confused",
+            "x": 0.8,
+            "framing": "waist"
+          },
+          "build": {
+            "kind": "meter",
+            "variant": "battery",
+            "x": 0.58,
+            "y": 0.6,
+            "scale": 0.45,
+            "levels": [
+              0.5,
+              0.12
+            ],
+            "label": "usefulness"
+          },
+          "beats": [
+            {
+              "cue": "you",
+              "caption": {
+                "text": "on you: not much",
+                "red": [
+                  "not"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "much",
+              "step": 2,
+              "fx": [
+                {
+                  "type": "question"
+                }
+              ]
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/92ae2534acf6eacd.wav",
+          "duration": 2.02,
+          "words": [
+            [
+              "On",
+              0,
+              0.22
+            ],
+            [
+              "you,",
+              0.22,
+              0.42
+            ],
+            [
+              "it",
+              0.58,
+              0.64
+            ],
+            [
+              "doesn't",
+              0.64,
+              0.94
+            ],
+            [
+              "seem",
+              0.94,
+              1.08
+            ],
+            [
+              "to",
+              1.08,
+              1.24
+            ],
+            [
+              "do",
+              1.24,
+              1.4
+            ],
+            [
+              "much.",
+              1.4,
+              1.6
+            ]
+          ]
+        },
+        {
+          "id": "gb-mice",
+          "narration": "But a Harvard study in mice found a twist.",
+          "set": {
+            "kind": "room",
+            "room": "lab",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "hold_right",
+            "face": "excited",
+            "x": 0.3,
+            "hold": {
+              "r": "microscope"
+            }
+          },
+          "beats": [
+            {
+              "cue": "Harvard",
+              "caption": {
+                "text": "Harvard mouse study",
+                "red": [
+                  "Harvard"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "mice",
+              "add": [
+                {
+                  "name": "mouse",
+                  "x": 0.5,
+                  "y": 0.62,
+                  "size": 0.2
+                }
+              ]
+            },
+            {
+              "cue": "twist",
+              "nib": {
+                "pose": "present",
+                "face": "shocked",
+                "hold": {},
+                "framing": "waist"
+              },
+              "fx": [
+                {
+                  "type": "exclaim"
+                }
+              ],
+              "clear": true
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/e0241330acc9a4a5.wav",
+          "duration": 2.482,
+          "words": [
+            [
+              "But",
+              0,
+              0.12
+            ],
+            [
+              "a",
+              0.12,
+              0.24
+            ],
+            [
+              "Harvard",
+              0.24,
+              0.54
+            ],
+            [
+              "study",
+              0.54,
+              0.9
+            ],
+            [
+              "in",
+              0.9,
+              1.12
+            ],
+            [
+              "mice",
+              1.12,
+              1.38
+            ],
+            [
+              "found",
+              1.38,
+              1.68
+            ],
+            [
+              "a",
+              1.68,
+              1.86
+            ],
+            [
+              "twist.",
+              1.86,
+              2.12
+            ]
+          ]
+        },
+        {
+          "id": "gb-hair",
+          "narration": "The same nerve and muscle also wake the stem cells that grow new hair.",
+          "set": {
+            "kind": "room",
+            "room": "lab",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "point_left",
+            "face": "happy",
+            "x": 0.84
+          },
+          "build": {
+            "kind": "steps",
+            "variant": "cycle",
+            "x": 0.42,
+            "y": 0.48,
+            "scale": 0.7,
+            "items": [
+              {
+                "prop": "snowflake",
+                "label": "cold"
+              },
+              {
+                "prop": "gear",
+                "label": "nerve + muscle"
+              },
+              {
+                "prop": "sparkles",
+                "label": "stem cells"
+              },
+              {
+                "prop": "star",
+                "label": "new hair"
+              }
+            ]
+          },
+          "beats": [
+            {
+              "cue": "nerve",
+              "step": 2
+            },
+            {
+              "cue": "stem",
+              "step": 3
+            },
+            {
+              "cue": "hair",
+              "step": 4,
+              "caption": {
+                "text": "grows new hair",
+                "red": [
+                  "hair"
+                ]
+              },
+              "clear": true
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/efab7b648a81e948.wav",
+          "duration": 3.818,
+          "words": [
+            [
+              "The",
+              0,
+              0.14
+            ],
+            [
+              "same",
+              0.14,
+              0.38
+            ],
+            [
+              "nerve",
+              0.38,
+              0.6
+            ],
+            [
+              "and",
+              0.6,
+              0.78
+            ],
+            [
+              "muscle",
+              0.78,
+              1.1
+            ],
+            [
+              "also",
+              1.1,
+              1.6
+            ],
+            [
+              "wake",
+              1.6,
+              1.82
+            ],
+            [
+              "the",
+              1.82,
+              2
+            ],
+            [
+              "stem",
+              2,
+              2.2
+            ],
+            [
+              "cells",
+              2.2,
+              2.5
+            ],
+            [
+              "that",
+              2.5,
+              2.8
+            ],
+            [
+              "grow",
+              2.8,
+              3
+            ],
+            [
+              "new",
+              3,
+              3.24
+            ],
+            [
+              "hair.",
+              3.24,
+              3.52
+            ]
+          ]
+        },
+        {
+          "id": "gb-side",
+          "narration": "So the goosebump muscle may still have a side job. Now, look at your wrist.",
+          "set": {
+            "kind": "room",
+            "room": "lab",
+            "cam": "close"
+          },
+          "nib": {
+            "pose": "thumbs_up",
+            "face": "smug",
+            "x": 0.45,
+            "framing": "face"
+          },
+          "beats": [
+            {
+              "cue": "side",
+              "caption": {
+                "text": "a side job",
+                "red": [
+                  "side"
+                ]
+              },
+              "clear": true,
+              "fx": [
+                {
+                  "type": "sparkle"
+                }
+              ]
+            },
+            {
+              "cue": "wrist",
+              "nib": {
+                "pose": "present",
+                "face": "happy"
+              },
+              "caption": {
+                "text": "next: the wrist",
+                "red": [
+                  "wrist"
+                ]
+              },
+              "clear": true
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/e7b761788cb1b6a4.wav",
+          "duration": 4.035,
+          "words": [
+            [
+              "So",
+              0,
+              0.16
+            ],
+            [
+              "the",
+              0.16,
+              0.28
+            ],
+            [
+              "goosebump",
+              0.28,
+              0.68
+            ],
+            [
+              "muscle",
+              0.68,
+              0.96
+            ],
+            [
+              "may",
+              0.96,
+              1.18
+            ],
+            [
+              "still",
+              1.18,
+              1.42
+            ],
+            [
+              "have",
+              1.42,
+              1.62
+            ],
+            [
+              "a",
+              1.62,
+              1.76
+            ],
+            [
+              "side",
+              1.76,
+              2.02
+            ],
+            [
+              "job.",
+              2.02,
+              2.38
+            ],
+            [
+              "Now,",
+              2.82,
+              2.98
+            ],
+            [
+              "look",
+              2.98,
+              3.2
+            ],
+            [
+              "at",
+              3.2,
+              3.32
+            ],
+            [
+              "your",
+              3.32,
+              3.46
+            ],
+            [
+              "wrist.",
+              3.46,
+              3.68
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wrist-tendon",
+      "title": "The Wrist Tendon",
+      "icon": "magnifier",
+      "color": "#F4A261",
+      "scenes": [
+        {
+          "id": "pl-test",
+          "narration": "The palmaris longus. Touch your thumb to your little finger and bend your wrist forward.",
+          "set": {
+            "kind": "room",
+            "room": "kitchen",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "present",
+            "face": "neutral",
+            "x": 0.82
+          },
+          "build": {
+            "kind": "steps",
+            "variant": "row",
+            "x": 0.42,
+            "y": 0.5,
+            "scale": 0.8,
+            "items": [
+              {
+                "prop": "hand",
+                "label": "your hand"
+              },
+              {
+                "prop": "hand",
+                "variant": "b",
+                "label": "bend: cord!"
+              }
+            ]
+          },
+          "beats": [
+            {
+              "cue": "palmaris",
+              "caption": {
+                "text": "palmaris longus",
+                "red": [
+                  "palmaris"
+                ]
+              }
+            },
+            {
+              "cue": "thumb",
+              "nib": {
+                "pose": "thumbs_up",
+                "face": "happy"
+              }
+            },
+            {
+              "cue": "little",
+              "caption": {
+                "text": "try it now",
+                "red": [
+                  "now"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "bend",
+              "step": 2,
+              "nib": {
+                "pose": "point_left",
+                "face": "excited"
+              }
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/a51fdfd9f29e3e9d.wav",
+          "duration": 4.437,
+          "words": [
+            [
+              "The",
+              0,
+              0.16
+            ],
+            [
+              "palmaris",
+              0.16,
+              0.74
+            ],
+            [
+              "longus.",
+              0.74,
+              1.28
+            ],
+            [
+              "Touch",
+              1.7,
+              1.8
+            ],
+            [
+              "your",
+              1.8,
+              2
+            ],
+            [
+              "thumb",
+              2,
+              2.2
+            ],
+            [
+              "to",
+              2.2,
+              2.36
+            ],
+            [
+              "your",
+              2.36,
+              2.48
+            ],
+            [
+              "little",
+              2.48,
+              2.6
+            ],
+            [
+              "finger",
+              2.6,
+              2.94
+            ],
+            [
+              "and",
+              2.94,
+              3.22
+            ],
+            [
+              "bend",
+              3.22,
+              3.4
+            ],
+            [
+              "your",
+              3.4,
+              3.56
+            ],
+            [
+              "wrist",
+              3.56,
+              3.74
+            ],
+            [
+              "forward.",
+              3.74,
+              4.08
+            ]
+          ]
+        },
+        {
+          "id": "pl-cord",
+          "narration": "If a thin cord pops up at the front of your wrist, that's the tendon.",
+          "set": {
+            "kind": "room",
+            "room": "kitchen",
+            "cam": "close"
+          },
+          "nib": {
+            "pose": "hold_right",
+            "face": "excited",
+            "x": 0.36,
+            "framing": "waist",
+            "hold": {
+              "r": "magnifier"
+            }
+          },
+          "beats": [
+            {
+              "cue": "cord",
+              "add": [
+                {
+                  "name": "hand",
+                  "x": 0.57,
+                  "y": 0.5,
+                  "size": 0.26,
+                  "id": "hand",
+                  "variant": "b",
+                  "focus": true
+                }
+              ],
+              "fx": [
+                {
+                  "type": "exclaim",
+                  "target": "hand"
+                }
+              ]
+            },
+            {
+              "cue": "front",
+              "fx": [
+                {
+                  "type": "sparkle",
+                  "target": "hand"
+                }
+              ]
+            },
+            {
+              "cue": "tendon",
+              "caption": {
+                "text": "that's the tendon",
+                "red": [
+                  "tendon"
+                ]
+              },
+              "clear": true,
+              "nib": {
+                "face": "laugh"
+              }
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/5ad83d828ca00d41.wav",
+          "duration": 3.459,
+          "words": [
+            [
+              "If",
+              0,
+              0.12
+            ],
+            [
+              "a",
+              0.12,
+              0.26
+            ],
+            [
+              "thin",
+              0.26,
+              0.48
+            ],
+            [
+              "cord",
+              0.48,
+              0.8
+            ],
+            [
+              "pops",
+              0.8,
+              1.08
+            ],
+            [
+              "up",
+              1.08,
+              1.28
+            ],
+            [
+              "at",
+              1.28,
+              1.38
+            ],
+            [
+              "the",
+              1.38,
+              1.5
+            ],
+            [
+              "front",
+              1.5,
+              1.64
+            ],
+            [
+              "of",
+              1.64,
+              1.76
+            ],
+            [
+              "your",
+              1.76,
+              1.88
+            ],
+            [
+              "wrist,",
+              1.88,
+              2.2
+            ],
+            [
+              "that's",
+              2.5,
+              2.72
+            ],
+            [
+              "the",
+              2.72,
+              2.82
+            ],
+            [
+              "tendon.",
+              2.82,
+              3.08
+            ]
+          ]
+        },
+        {
+          "id": "pl-white",
+          "narration": "In one Los Angeles study, thirteen to fifteen in a hundred wrists of white patients lacked it.",
+          "set": {
+            "kind": "room",
+            "room": "gym",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "point_right",
+            "face": "neutral",
+            "x": 0.12
+          },
+          "build": {
+            "kind": "crowd",
+            "x": 0.58,
+            "y": 0.6,
+            "scale": 0.9,
+            "rows": 2,
+            "cols": 10,
+            "highlight": 3,
+            "face": "neutral",
+            "label": "wrists without it"
+          },
+          "beats": [
+            {
+              "cue": "study",
+              "step": 2
+            },
+            {
+              "cue": "thirteen",
+              "step": 3,
+              "caption": {
+                "text": "13–15 in 100 wrists",
+                "red": [
+                  "13–15"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "white",
+              "nib": {
+                "pose": "arms_crossed"
+              }
+            },
+            {
+              "cue": "lacked",
+              "nib": {
+                "pose": "hands_on_head",
+                "face": "shocked"
+              },
+              "fx": [
+                {
+                  "type": "exclaim"
+                }
+              ]
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/0d6ecd1e6a8a5faa.wav",
+          "duration": 5.126,
+          "words": [
+            [
+              "In",
+              0,
+              0.12
+            ],
+            [
+              "one",
+              0.12,
+              0.38
+            ],
+            [
+              "Los",
+              0.38,
+              0.54
+            ],
+            [
+              "Angeles",
+              0.54,
+              1
+            ],
+            [
+              "study,",
+              1,
+              1.38
+            ],
+            [
+              "thirteen",
+              1.82,
+              2.06
+            ],
+            [
+              "to",
+              2.06,
+              2.24
+            ],
+            [
+              "fifteen",
+              2.24,
+              2.64
+            ],
+            [
+              "in",
+              2.64,
+              2.9
+            ],
+            [
+              "a",
+              2.9,
+              3
+            ],
+            [
+              "hundred",
+              3,
+              3.3
+            ],
+            [
+              "wrists",
+              3.3,
+              3.64
+            ],
+            [
+              "of",
+              3.64,
+              3.8
+            ],
+            [
+              "white",
+              3.8,
+              4
+            ],
+            [
+              "patients",
+              4,
+              4.48
+            ],
+            [
+              "lacked",
+              4.48,
+              4.78
+            ],
+            [
+              "it.",
+              4.78,
+              4.96
+            ]
+          ]
+        },
+        {
+          "id": "pl-asian",
+          "narration": "Among Asian patients, just three wrists in a hundred.",
+          "set": {
+            "kind": "room",
+            "room": "shop",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "point_left",
+            "face": "happy",
+            "x": 0.86
+          },
+          "build": {
+            "kind": "bars",
+            "x": 0.42,
+            "y": 0.56,
+            "scale": 0.8,
+            "bars": [
+              {
+                "label": "white",
+                "value": 14,
+                "text": "13–15"
+              },
+              {
+                "label": "Asian",
+                "value": 3,
+                "text": "3"
+              }
+            ]
+          },
+          "beats": [
+            {
+              "cue": "Asian",
+              "step": 2
+            },
+            {
+              "cue": "three",
+              "step": 3,
+              "caption": {
+                "text": "just 3 in 100",
+                "red": [
+                  "3"
+                ]
+              },
+              "clear": true
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/2c79cf0843b5bdae.wav",
+          "duration": 2.98,
+          "words": [
+            [
+              "Among",
+              0,
+              0.26
+            ],
+            [
+              "Asian",
+              0.26,
+              0.62
+            ],
+            [
+              "patients,",
+              0.62,
+              1.1
+            ],
+            [
+              "just",
+              1.36,
+              1.46
+            ],
+            [
+              "three",
+              1.46,
+              1.76
+            ],
+            [
+              "wrists",
+              1.76,
+              2.08
+            ],
+            [
+              "in",
+              2.08,
+              2.28
+            ],
+            [
+              "a",
+              2.28,
+              2.36
+            ],
+            [
+              "hundred.",
+              2.36,
+              2.68
+            ]
+          ]
+        },
+        {
+          "id": "pl-spare",
+          "narration": "Surgeons love it as a spare part for rebuilding other tendons. Next, your ears.",
+          "set": {
+            "kind": "room",
+            "room": "shop",
+            "cam": "medium"
+          },
+          "nib": {
+            "pose": "hold_right",
+            "face": "happy",
+            "x": 0.4,
+            "framing": "waist",
+            "hold": {
+              "r": "gear"
+            }
+          },
+          "beats": [
+            {
+              "cue": "spare",
+              "caption": {
+                "text": "a spare part",
+                "red": [
+                  "spare"
+                ]
+              },
+              "clear": true,
+              "fx": [
+                {
+                  "type": "sparkle"
+                }
+              ]
+            },
+            {
+              "cue": "ears",
+              "nib": {
+                "pose": "point_up",
+                "face": "excited",
+                "hold": {}
+              },
+              "caption": {
+                "text": "next: ears",
+                "red": [
+                  "ears"
+                ]
+              },
+              "clear": true
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/46a44fc3d8ac6996.wav",
+          "duration": 4.685,
+          "words": [
+            [
+              "Surgeons",
+              0,
+              0.46
+            ],
+            [
+              "love",
+              0.46,
+              0.78
+            ],
+            [
+              "it",
+              0.78,
+              0.92
+            ],
+            [
+              "as",
+              0.92,
+              1.06
+            ],
+            [
+              "a",
+              1.06,
+              1.18
+            ],
+            [
+              "spare",
+              1.18,
+              1.38
+            ],
+            [
+              "part",
+              1.38,
+              1.68
+            ],
+            [
+              "for",
+              1.68,
+              1.88
+            ],
+            [
+              "rebuilding",
+              1.88,
+              2.24
+            ],
+            [
+              "other",
+              2.24,
+              2.54
+            ],
+            [
+              "tendons.",
+              2.54,
+              3.08
+            ],
+            [
+              "Next,",
+              3.58,
+              3.74
+            ],
+            [
+              "your",
+              3.88,
+              4
+            ],
+            [
+              "ears.",
+              4,
+              4.28
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ear-muscles",
+      "title": "Ear Muscles",
+      "icon": "headphones",
+      "color": "#B5E48C",
+      "scenes": [
+        {
+          "id": "em-three",
+          "narration": "Your ear muscles. Three large muscles connect your outer ear to your skull.",
+          "set": {
+            "kind": "room",
+            "room": "bar",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "point_right",
+            "face": "happy",
+            "x": 0.1
+          },
+          "build": {
+            "kind": "cutaway",
+            "variant": "callouts",
+            "x": 0.6,
+            "y": 0.53,
+            "scale": 0.72,
+            "prop": "skull",
+            "size": 0.5,
+            "callouts": [
+              {
+                "at": [
+                  0.8,
+                  -0.35
+                ],
+                "label": "upper",
+                "side": "right"
+              },
+              {
+                "at": [
+                  -0.92,
+                  0.05
+                ],
+                "label": "front",
+                "side": "left"
+              },
+              {
+                "at": [
+                  0.95,
+                  0.3
+                ],
+                "label": "back",
+                "side": "right"
+              }
+            ]
+          },
+          "beats": [
+            {
+              "cue": "ear",
+              "caption": {
+                "text": "ear muscles",
+                "red": [
+                  "ear"
+                ]
+              }
+            },
+            {
+              "cue": "Three",
+              "step": 2,
+              "caption": {
+                "text": "3 muscles per ear",
+                "red": [
+                  "3"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "large",
+              "step": 3
+            },
+            {
+              "cue": "connect",
+              "step": 4
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/d641248da7366476.wav",
+          "duration": 4.126,
+          "words": [
+            [
+              "Your",
+              0,
+              0.18
+            ],
+            [
+              "ear",
+              0.18,
+              0.34
+            ],
+            [
+              "muscles.",
+              0.34,
+              0.72
+            ],
+            [
+              "Three",
+              1.2,
+              1.38
+            ],
+            [
+              "large",
+              1.38,
+              1.76
+            ],
+            [
+              "muscles",
+              1.76,
+              2.18
+            ],
+            [
+              "connect",
+              2.32,
+              2.56
+            ],
+            [
+              "your",
+              2.56,
+              2.78
+            ],
+            [
+              "outer",
+              2.78,
+              3.02
+            ],
+            [
+              "ear",
+              3.02,
+              3.32
+            ],
+            [
+              "to",
+              3.32,
+              3.48
+            ],
+            [
+              "your",
+              3.48,
+              3.58
+            ],
+            [
+              "skull.",
+              3.58,
+              3.82
+            ]
+          ]
+        },
+        {
+          "id": "em-pets",
+          "narration": "Cats and dogs twitch their ears toward new sounds.",
+          "set": {
+            "kind": "room",
+            "room": "living_room",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "stand",
+            "face": "laugh",
+            "x": 0.58
+          },
+          "beats": [
+            {
+              "cue": "Cats",
+              "add": [
+                {
+                  "name": "cat",
+                  "x": 0.22,
+                  "y": 0.8,
+                  "size": 0.2
+                }
+              ]
+            },
+            {
+              "cue": "dogs",
+              "add": [
+                {
+                  "name": "dog",
+                  "x": 0.72,
+                  "y": 0.8,
+                  "size": 0.2
+                }
+              ]
+            },
+            {
+              "cue": "twitch",
+              "fx": [
+                {
+                  "type": "motion",
+                  "target": "cat"
+                }
+              ],
+              "caption": {
+                "text": "ears turn to sounds",
+                "red": [
+                  "turn"
+                ]
+              }
+            },
+            {
+              "cue": "sounds",
+              "nib": {
+                "pose": "cheer"
+              }
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/4ae139dc2c4559c5.wav",
+          "duration": 2.87,
+          "words": [
+            [
+              "Cats",
+              0,
+              0.28
+            ],
+            [
+              "and",
+              0.28,
+              0.44
+            ],
+            [
+              "dogs",
+              0.44,
+              0.78
+            ],
+            [
+              "twitch",
+              0.78,
+              1.1
+            ],
+            [
+              "their",
+              1.1,
+              1.36
+            ],
+            [
+              "ears",
+              1.36,
+              1.64
+            ],
+            [
+              "toward",
+              1.64,
+              1.96
+            ],
+            [
+              "new",
+              1.96,
+              2.16
+            ],
+            [
+              "sounds.",
+              2.16,
+              2.5
+            ]
+          ]
+        },
+        {
+          "id": "em-lost",
+          "narration": "Our ancestors lost that trick about twenty-five million years ago.",
+          "set": {
+            "kind": "room",
+            "room": "living_room",
+            "cam": "medium"
+          },
+          "nib": {
+            "pose": "hold_right",
+            "face": "sad",
+            "x": 0.28,
+            "framing": "waist",
+            "hold": {
+              "r": "hourglass"
+            }
+          },
+          "beats": [
+            {
+              "cue": "lost",
+              "fx": [
+                {
+                  "type": "sweat"
+                }
+              ]
+            },
+            {
+              "cue": "twenty",
+              "caption": {
+                "text": "25 million years",
+                "red": [
+                  "25"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "ago",
+              "nib": {
+                "face": "crying",
+                "hold": {
+                  "r": {
+                    "name": "hourglass",
+                    "variant": "b"
+                  }
+                }
+              }
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/a5e1d59574b5b0f2.wav",
+          "duration": 3.518,
+          "words": [
+            [
+              "Our",
+              0,
+              0.14
+            ],
+            [
+              "ancestors",
+              0.14,
+              0.52
+            ],
+            [
+              "lost",
+              0.52,
+              0.98
+            ],
+            [
+              "that",
+              0.98,
+              1.24
+            ],
+            [
+              "trick",
+              1.24,
+              1.46
+            ],
+            [
+              "about",
+              1.46,
+              1.74
+            ],
+            [
+              "twenty-five",
+              1.74,
+              2.32
+            ],
+            [
+              "million",
+              2.32,
+              2.6
+            ],
+            [
+              "years",
+              2.6,
+              2.98
+            ],
+            [
+              "ago.",
+              2.98,
+              3.24
+            ]
+          ]
+        },
+        {
+          "id": "em-cafe",
+          "narration": "Yet in a study of twenty people, the muscle above the ear worked harder when listening got difficult.",
+          "set": {
+            "kind": "room",
+            "room": "cafe",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "hold_both",
+            "face": "worried",
+            "x": 0.22,
+            "hold": {
+              "both": "headphones"
+            }
+          },
+          "beats": [
+            {
+              "cue": "study",
+              "caption": {
+                "text": "20-person study",
+                "red": [
+                  "20-person"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "muscle",
+              "nib": {
+                "framing": "waist"
+              },
+              "fx": [
+                {
+                  "type": "motion",
+                  "target": "0.30,0.36"
+                },
+                {
+                  "type": "shake",
+                  "dur": 0.8
+                }
+              ]
+            },
+            {
+              "cue": "harder",
+              "fx": [
+                {
+                  "type": "sweat"
+                }
+              ],
+              "caption": {
+                "text": "works harder",
+                "red": [
+                  "harder"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "difficult",
+              "nib": {
+                "pose": "sweat_wipe",
+                "face": "scared",
+                "framing": "full",
+                "hold": {}
+              },
+              "add": [
+                {
+                  "name": "megaphone",
+                  "x": 0.8,
+                  "y": 0.4,
+                  "size": 0.2,
+                  "enter": "slide_left"
+                }
+              ]
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/ceb23a6a42741ed5.wav",
+          "duration": 5.088,
+          "words": [
+            [
+              "Yet",
+              0,
+              0.2
+            ],
+            [
+              "in",
+              0.2,
+              0.34
+            ],
+            [
+              "a",
+              0.34,
+              0.44
+            ],
+            [
+              "study",
+              0.44,
+              0.66
+            ],
+            [
+              "of",
+              0.66,
+              0.84
+            ],
+            [
+              "twenty",
+              0.84,
+              1.06
+            ],
+            [
+              "people,",
+              1.06,
+              1.44
+            ],
+            [
+              "the",
+              1.8,
+              1.88
+            ],
+            [
+              "muscle",
+              1.88,
+              2.14
+            ],
+            [
+              "above",
+              2.14,
+              2.44
+            ],
+            [
+              "the",
+              2.44,
+              2.6
+            ],
+            [
+              "ear",
+              2.6,
+              2.84
+            ],
+            [
+              "worked",
+              2.84,
+              3.14
+            ],
+            [
+              "harder",
+              3.14,
+              3.52
+            ],
+            [
+              "when",
+              3.52,
+              3.74
+            ],
+            [
+              "listening",
+              3.74,
+              4.06
+            ],
+            [
+              "got",
+              4.06,
+              4.36
+            ],
+            [
+              "difficult.",
+              4.36,
+              4.7
+            ]
+          ]
+        },
+        {
+          "id": "em-best",
+          "narration": "Your ears are still trying their best. They just don't achieve much. Last, the organ everyone calls useless.",
+          "set": {
+            "kind": "room",
+            "room": "cafe",
+            "cam": "close"
+          },
+          "nib": {
+            "pose": "cheer",
+            "face": "excited",
+            "x": 0.28,
+            "framing": "waist"
+          },
+          "beats": [
+            {
+              "cue": "best",
+              "fx": [
+                {
+                  "type": "sparkle"
+                }
+              ],
+              "caption": {
+                "text": "still trying",
+                "red": [
+                  "trying"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "achieve",
+              "nib": {
+                "face": "sad"
+              },
+              "fx": [
+                {
+                  "type": "sweat"
+                }
+              ],
+              "caption": {
+                "text": "not much luck",
+                "red": [
+                  "not"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "organ",
+              "cam": "wide",
+              "nib": {
+                "face": "smug",
+                "framing": "full"
+              },
+              "caption": {
+                "text": "last: \"useless\"?",
+                "red": [
+                  "useless"
+                ]
+              },
+              "clear": true
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/a685d9a0b51db480.wav",
+          "duration": 5.716,
+          "words": [
+            [
+              "Your",
+              0,
+              0.16
+            ],
+            [
+              "ears",
+              0.16,
+              0.42
+            ],
+            [
+              "are",
+              0.42,
+              0.6
+            ],
+            [
+              "still",
+              0.6,
+              0.84
+            ],
+            [
+              "trying",
+              0.84,
+              1.14
+            ],
+            [
+              "their",
+              1.14,
+              1.34
+            ],
+            [
+              "best.",
+              1.34,
+              1.66
+            ],
+            [
+              "They",
+              1.88,
+              1.94
+            ],
+            [
+              "just",
+              1.94,
+              2.1
+            ],
+            [
+              "don't",
+              2.1,
+              2.34
+            ],
+            [
+              "achieve",
+              2.34,
+              2.6
+            ],
+            [
+              "much.",
+              2.6,
+              2.92
+            ],
+            [
+              "Last,",
+              3.48,
+              3.64
+            ],
+            [
+              "the",
+              3.78,
+              3.86
+            ],
+            [
+              "organ",
+              3.86,
+              4.14
+            ],
+            [
+              "everyone",
+              4.14,
+              4.54
+            ],
+            [
+              "calls",
+              4.54,
+              4.98
+            ],
+            [
+              "useless.",
+              4.98,
+              5.32
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "appendix",
+      "title": "The Appendix",
+      "icon": "question",
+      "color": "#8ECAE6",
+      "scenes": [
+        {
+          "id": "ap-famous",
+          "narration": "The appendix. This pouch is famous for getting inflamed and cut out.",
+          "set": {
+            "kind": "room",
+            "room": "pattern_rays",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "hands_on_head",
+            "face": "worried",
+            "x": 0.22,
+            "framing": "waist"
+          },
+          "props": [
+            {
+              "name": "appendix",
+              "x": 0.47,
+              "y": 0.5,
+              "size": 0.28,
+              "focus": true
+            }
+          ],
+          "beats": [
+            {
+              "cue": "appendix",
+              "caption": {
+                "text": "the appendix",
+                "red": [
+                  "appendix"
+                ]
+              }
+            },
+            {
+              "cue": "inflamed",
+              "remove": [
+                "appendix"
+              ],
+              "add": [
+                {
+                  "name": "appendix",
+                  "x": 0.47,
+                  "y": 0.5,
+                  "size": 0.28,
+                  "id": "appx",
+                  "variant": "b",
+                  "focus": true
+                }
+              ],
+              "fx": [
+                {
+                  "type": "steam",
+                  "target": "appx",
+                  "dur": 1.2
+                }
+              ],
+              "nib": {
+                "face": "tired"
+              },
+              "caption": {
+                "text": "inflamed, cut out",
+                "red": [
+                  "inflamed"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "cut",
+              "remove": [
+                "appx"
+              ],
+              "add": [
+                {
+                  "name": "bandage",
+                  "x": 0.47,
+                  "y": 0.5,
+                  "size": 0.18,
+                  "enter": "drop"
+                }
+              ],
+              "nib": {
+                "face": "shocked"
+              }
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/11b7238806f73af8.wav",
+          "duration": 3.815,
+          "words": [
+            [
+              "The",
+              0,
+              0.18
+            ],
+            [
+              "appendix.",
+              0.18,
+              0.6
+            ],
+            [
+              "This",
+              1,
+              1.12
+            ],
+            [
+              "pouch",
+              1.12,
+              1.36
+            ],
+            [
+              "is",
+              1.36,
+              1.62
+            ],
+            [
+              "famous",
+              1.62,
+              1.82
+            ],
+            [
+              "for",
+              1.82,
+              2.14
+            ],
+            [
+              "getting",
+              2.14,
+              2.38
+            ],
+            [
+              "inflamed",
+              2.38,
+              2.98
+            ],
+            [
+              "and",
+              2.98,
+              3.16
+            ],
+            [
+              "cut",
+              3.16,
+              3.32
+            ],
+            [
+              "out.",
+              3.32,
+              3.58
+            ]
+          ]
+        },
+        {
+          "id": "ap-darwin",
+          "narration": "Calling it a useless leftover goes back at least to Charles Darwin.",
+          "set": {
+            "kind": "room",
+            "room": "bus",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "read",
+            "face": "smug",
+            "x": 0.45
+          },
+          "beats": [
+            {
+              "cue": "useless",
+              "caption": {
+                "text": "a useless leftover?",
+                "red": [
+                  "useless"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "Darwin",
+              "fx": [
+                {
+                  "type": "question"
+                }
+              ]
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/482158f16e2f8d82.wav",
+          "duration": 3.554,
+          "words": [
+            [
+              "Calling",
+              0,
+              0.28
+            ],
+            [
+              "it",
+              0.28,
+              0.42
+            ],
+            [
+              "a",
+              0.42,
+              0.54
+            ],
+            [
+              "useless",
+              0.54,
+              0.86
+            ],
+            [
+              "leftover",
+              0.86,
+              1.42
+            ],
+            [
+              "goes",
+              1.42,
+              1.72
+            ],
+            [
+              "back",
+              1.72,
+              2.02
+            ],
+            [
+              "at",
+              2.02,
+              2.14
+            ],
+            [
+              "least",
+              2.14,
+              2.32
+            ],
+            [
+              "to",
+              2.32,
+              2.56
+            ],
+            [
+              "Charles",
+              2.56,
+              2.86
+            ],
+            [
+              "Darwin.",
+              2.86,
+              3.22
+            ]
+          ]
+        },
+        {
+          "id": "ap-thirty",
+          "narration": "But in mammals, it has evolved separately more than thirty times.",
+          "set": {
+            "kind": "stage",
+            "floor": "desk"
+          },
+          "nib": {
+            "pose": "point_left",
+            "face": "excited",
+            "x": 0.86
+          },
+          "build": {
+            "kind": "cutaway",
+            "variant": "particles",
+            "x": 0.42,
+            "y": 0.52,
+            "scale": 0.8,
+            "prop": "dna",
+            "size": 0.7,
+            "particles": 32
+          },
+          "beats": [
+            {
+              "cue": "mammals",
+              "step": 2
+            },
+            {
+              "cue": "thirty",
+              "step": 3,
+              "caption": {
+                "text": "evolved 30+ times",
+                "red": [
+                  "30+"
+                ]
+              },
+              "clear": true
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/aa8849ac05c9ed12.wav",
+          "duration": 3.404,
+          "words": [
+            [
+              "But",
+              0,
+              0.12
+            ],
+            [
+              "in",
+              0.12,
+              0.24
+            ],
+            [
+              "mammals,",
+              0.24,
+              0.58
+            ],
+            [
+              "it",
+              0.9,
+              0.94
+            ],
+            [
+              "has",
+              0.94,
+              1.06
+            ],
+            [
+              "evolved",
+              1.06,
+              1.42
+            ],
+            [
+              "separately",
+              1.42,
+              1.9
+            ],
+            [
+              "more",
+              1.9,
+              2.18
+            ],
+            [
+              "than",
+              2.18,
+              2.38
+            ],
+            [
+              "thirty",
+              2.38,
+              2.62
+            ],
+            [
+              "times.",
+              2.62,
+              3.06
+            ]
+          ]
+        },
+        {
+          "id": "ap-never",
+          "narration": "And once it appears, it almost never disappears.",
+          "set": {
+            "kind": "room",
+            "room": "inside_body",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "stand",
+            "face": "happy",
+            "x": 0.12
+          },
+          "build": {
+            "kind": "compare",
+            "variant": "scale",
+            "x": 0.58,
+            "y": 0.58,
+            "scale": 0.72,
+            "left": {
+              "label": "appears",
+              "prop": "check",
+              "value": 1
+            },
+            "right": {
+              "label": "disappears",
+              "prop": "cross",
+              "value": 0.2
+            }
+          },
+          "beats": [
+            {
+              "cue": "appears",
+              "step": 2
+            },
+            {
+              "cue": "disappears",
+              "step": 3,
+              "caption": {
+                "text": "almost never gone",
+                "red": [
+                  "never"
+                ]
+              },
+              "clear": true
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/bd439b2a2efa6c77.wav",
+          "duration": 2.832,
+          "words": [
+            [
+              "And",
+              0,
+              0.14
+            ],
+            [
+              "once",
+              0.14,
+              0.34
+            ],
+            [
+              "it",
+              0.34,
+              0.52
+            ],
+            [
+              "appears,",
+              0.52,
+              0.88
+            ],
+            [
+              "it",
+              1.12,
+              1.2
+            ],
+            [
+              "almost",
+              1.2,
+              1.48
+            ],
+            [
+              "never",
+              1.48,
+              1.84
+            ],
+            [
+              "disappears.",
+              1.84,
+              2.36
+            ]
+          ]
+        },
+        {
+          "id": "ap-immune",
+          "narration": "It contains immune cells.",
+          "set": {
+            "kind": "room",
+            "room": "inside_body",
+            "cam": "medium"
+          },
+          "nib": {
+            "pose": "hold_left",
+            "face": "happy",
+            "x": 0.62,
+            "framing": "waist",
+            "hold": {
+              "l": "shield"
+            }
+          },
+          "beats": [
+            {
+              "cue": "immune",
+              "caption": {
+                "text": "immune cells",
+                "red": [
+                  "immune"
+                ]
+              },
+              "clear": true,
+              "nib": {
+                "face": "smug"
+              },
+              "fx": [
+                {
+                  "type": "sparkle",
+                  "target": "nib"
+                }
+              ]
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/13602a1bfefaeeff.wav",
+          "duration": 1.913,
+          "words": [
+            [
+              "It",
+              0,
+              0.16
+            ],
+            [
+              "contains",
+              0.16,
+              0.64
+            ],
+            [
+              "immune",
+              0.64,
+              1.06
+            ],
+            [
+              "cells.",
+              1.06,
+              1.5
+            ]
+          ]
+        },
+        {
+          "id": "ap-safe",
+          "narration": "It may even be a safe house for helpful gut bacteria.",
+          "set": {
+            "kind": "room",
+            "room": "inside_body",
+            "cam": "close"
+          },
+          "nib": {
+            "pose": "hold_right",
+            "face": "smug",
+            "x": 0.4,
+            "framing": "waist",
+            "hold": {
+              "r": "house"
+            }
+          },
+          "beats": [
+            {
+              "cue": "safe",
+              "caption": {
+                "text": "a safe house?",
+                "red": [
+                  "safe"
+                ]
+              },
+              "clear": true
+            },
+            {
+              "cue": "bacteria",
+              "add": [
+                {
+                  "name": "microbe",
+                  "x": 0.6,
+                  "y": 0.42,
+                  "size": 0.16,
+                  "enter": "slide_left"
+                }
+              ],
+              "fx": [
+                {
+                  "type": "hearts",
+                  "dur": 1.2
+                }
+              ]
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/a083707789afb32f.wav",
+          "duration": 2.981,
+          "words": [
+            [
+              "It",
+              0,
+              0.14
+            ],
+            [
+              "may",
+              0.14,
+              0.26
+            ],
+            [
+              "even",
+              0.26,
+              0.48
+            ],
+            [
+              "be",
+              0.48,
+              0.64
+            ],
+            [
+              "a",
+              0.64,
+              0.76
+            ],
+            [
+              "safe",
+              0.76,
+              0.96
+            ],
+            [
+              "house",
+              0.96,
+              1.24
+            ],
+            [
+              "for",
+              1.24,
+              1.52
+            ],
+            [
+              "helpful",
+              1.52,
+              1.84
+            ],
+            [
+              "gut",
+              1.84,
+              2.14
+            ],
+            [
+              "bacteria.",
+              2.14,
+              2.54
+            ]
+          ]
+        },
+        {
+          "id": "ap-end",
+          "narration": "So maybe it's not so useless after all.",
+          "set": {
+            "kind": "room",
+            "room": "inside_body",
+            "cam": "wide"
+          },
+          "nib": {
+            "pose": "thumbs_up",
+            "face": "laugh",
+            "x": 0.5
+          },
+          "beats": [
+            {
+              "cue": "maybe",
+              "nib": {
+                "framing": "waist"
+              }
+            },
+            {
+              "cue": "useless",
+              "caption": {
+                "text": "not so useless",
+                "red": [
+                  "not"
+                ]
+              },
+              "clear": true,
+              "fx": [
+                {
+                  "type": "sparkle"
+                }
+              ]
+            }
+          ],
+          "audio": "audio/every-useless-body-part-test/1dc7f33cea7b7c64.wav",
+          "duration": 2.396,
+          "words": [
+            [
+              "So",
+              0,
+              0.2
+            ],
+            [
+              "maybe",
+              0.2,
+              0.46
+            ],
+            [
+              "it's",
+              0.46,
+              0.72
+            ],
+            [
+              "not",
+              0.72,
+              0.86
+            ],
+            [
+              "so",
+              0.86,
+              1.08
+            ],
+            [
+              "useless",
+              1.08,
+              1.5
+            ],
+            [
+              "after",
+              1.5,
+              1.8
+            ],
+            [
+              "all.",
+              1.8,
+              2.1
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "mix": "audio/every-useless-body-part-test/mix.wav",
+    "mixHash": "909a3d3163105fc1"
+  }
+}

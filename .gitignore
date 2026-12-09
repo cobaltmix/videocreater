@@ -10,3 +10,8 @@ node_modules/
 models/
 out/
 assets/audio/
+dist/
+__pycache__/
+assets/library/preview/
+assets/music/*.wav
+assets/sfx/*.wav

@@ -1,0 +1,52 @@
+{
+  "_comment": "Pronunciations for Kokoro TTS (scripts/voice.py). Key = the word as written in the script (whole-word match, case-insensitive unless \"case\": true). Give either \"ipa\" (Kokoro/espeak phonemes, stress marks before the vowel: ˈ primary, ˌ secondary) or \"say\" (a respelling Kokoro reads normally). Optional \"heard\": the ways Whisper may spell the term, accepted as correct by the check. Editing an entry regenerates only the lines that contain the term. Check a guess with: uv run scripts/voice.py audition --voices am_michael --speeds 1.1",
+  "terms": {
+    "Nib": {
+      "ipa": "nˈɪb",
+      "case": true,
+      "heard": [
+        "nib",
+        "nibb",
+        "knib"
+      ]
+    },
+    "adenosine": {
+      "ipa": "ədˈɛnəsˌiːn",
+      "heard": [
+        "adenosin",
+        "a denosine"
+      ]
+    },
+    "melatonin": {
+      "ipa": "mˌɛlətˈoʊnɪn"
+    },
+    "circadian": {
+      "ipa": "sɚkˈeɪdiən"
+    },
+    "NASA": {
+      "say": "nassa",
+      "case": true
+    },
+    "palmaris longus": {
+      "ipa": "pælmˈɛɹɪs lˈɔŋɡəs",
+      "heard": [
+        "palmaris longest",
+        "palmaris long gus",
+        "pal marris longus"
+      ]
+    },
+    "mouth": {
+      "heard": [
+        "mouths"
+      ],
+      "say": "mouth"
+    },
+    "twenties": {
+      "heard": [
+        "twenty s",
+        "twenty's"
+      ],
+      "say": "twenties"
+    }
+  }
+}

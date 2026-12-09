@@ -1,0 +1,170 @@
+{
+  "$schema": "../video.schema.json",
+  "id": "fit-12",
+  "title": "Grid fit test 12",
+  "thumbnail": {
+    "headline": "Every hot drink explained",
+    "red": [
+      "hot",
+      "drink"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "c1-coffee",
+      "title": "coffee",
+      "icon": "coffee",
+      "color": "#FEEE95",
+      "scenes": [
+        {
+          "id": "s1",
+          "type": "text_card",
+          "text": "coffee"
+        }
+      ]
+    },
+    {
+      "id": "c2-tea",
+      "title": "tea",
+      "icon": "tea",
+      "color": "#141414",
+      "scenes": [
+        {
+          "id": "s2",
+          "type": "text_card",
+          "text": "tea"
+        }
+      ]
+    },
+    {
+      "id": "c3-teapot",
+      "title": "teapot",
+      "icon": "teapot",
+      "color": "#E0AAEE",
+      "scenes": [
+        {
+          "id": "s3",
+          "type": "text_card",
+          "text": "teapot"
+        }
+      ]
+    },
+    {
+      "id": "c4-cup",
+      "title": "cup",
+      "icon": "cup",
+      "color": "#B2B2B2",
+      "scenes": [
+        {
+          "id": "s4",
+          "type": "text_card",
+          "text": "cup"
+        }
+      ]
+    },
+    {
+      "id": "c5-milk",
+      "title": "milk",
+      "icon": "milk",
+      "color": "#6C431D",
+      "scenes": [
+        {
+          "id": "s5",
+          "type": "text_card",
+          "text": "milk"
+        }
+      ]
+    },
+    {
+      "id": "c6-water",
+      "title": "water",
+      "icon": "water",
+      "color": "#013672",
+      "scenes": [
+        {
+          "id": "s6",
+          "type": "text_card",
+          "text": "water"
+        }
+      ]
+    },
+    {
+      "id": "c7-ice",
+      "title": "ice",
+      "icon": "ice",
+      "color": "#353433",
+      "scenes": [
+        {
+          "id": "s7",
+          "type": "text_card",
+          "text": "ice"
+        }
+      ]
+    },
+    {
+      "id": "c8-bean",
+      "title": "bean",
+      "icon": "bean",
+      "color": "#FF007D",
+      "scenes": [
+        {
+          "id": "s8",
+          "type": "text_card",
+          "text": "bean"
+        }
+      ]
+    },
+    {
+      "id": "c9-leaf",
+      "title": "leaf",
+      "icon": "leaf",
+      "color": "#FF6320",
+      "scenes": [
+        {
+          "id": "s9",
+          "type": "text_card",
+          "text": "leaf"
+        }
+      ]
+    },
+    {
+      "id": "c10-herb",
+      "title": "herb",
+      "icon": "herb",
+      "color": "#DEC594",
+      "scenes": [
+        {
+          "id": "s10",
+          "type": "text_card",
+          "text": "herb"
+        }
+      ]
+    },
+    {
+      "id": "c11-sugar",
+      "title": "sugar",
+      "icon": "sugar",
+      "color": "#04F7FF",
+      "scenes": [
+        {
+          "id": "s11",
+          "type": "text_card",
+          "text": "sugar"
+        }
+      ]
+    },
+    {
+      "id": "c12-cookie",
+      "title": "cookie",
+      "icon": "cookie",
+      "color": "#CBFD93",
+      "scenes": [
+        {
+          "id": "s12",
+          "type": "text_card",
+          "text": "cookie"
+        }
+      ]
+    }
+  ]
+}
