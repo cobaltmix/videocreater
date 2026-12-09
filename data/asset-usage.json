@@ -1,0 +1,446 @@
+{
+  "_note": "Cross-video asset usage (owner rule 2026-12-08: prefer least-recently-used). Updated by `npm run video -- usage <file> --commit` after each final render.",
+  "assets": {
+    "bg:bedroom@night": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:sleep": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "face:worried": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "prop:alarm": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "face:tired": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:office": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:yawn": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "face:yawning": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:facepalm": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "face:sad": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:pattern_rays": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:hold_right": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "face:excited": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "prop:pillow": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "prop:eye_mask": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "prop:energy_drink": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "prop:candle": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:shrug": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "face:confused": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:park": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:cheer": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "face:laugh": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:living_room@night": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "face:happy": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:fall": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "face:shocked": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:stage:grey": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:present": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "layout:clock:clock": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:point_left": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "face:smug": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:classroom": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "layout:timeline:line": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:thumbs_up": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:pattern_dots": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "layout:compare:split": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:cafe": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:sit_chair": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "layout:meter:bar": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "face:sleeping": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:hands_on_head": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "face:dizzy": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:gym": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:street@night": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:walk": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "prop:owl": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:lab": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:point_right": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "layout:cutaway:particles": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "face:scared": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:kitchen@night": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:drink": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "layout:meter:battery": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:bar": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:sweat_wipe": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "layout:compare:scale": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:stage:pavement": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "prop:moon": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "layout:crowd:grid": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "bg:bathroom": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:arms_crossed": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "pose:eat": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    },
+    "prop:toothbrush": {
+      "uses": 1,
+      "videos": [
+        "sleep-sample"
+      ],
+      "lastUsed": "2026-12-08"
+    }
+  }
+}

@@ -1,0 +1,928 @@
+{
+  "video": "sleep-sample",
+  "at": "2026-12-08T09:34:16.993Z",
+  "rows": [
+    {
+      "t": 0,
+      "shot": "cold-3am",
+      "bg": "bedroom@night",
+      "cam": "wide",
+      "pose": "sleep",
+      "face": "worried",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 0.23,
+      "shot": "cold-3am",
+      "bg": "bedroom@night",
+      "cam": "wide",
+      "pose": "sleep",
+      "face": "worried",
+      "framing": "full",
+      "props": [
+        "alarm"
+      ],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 1.63,
+      "shot": "cold-3am",
+      "bg": "bedroom@night",
+      "cam": "wide",
+      "pose": "sleep",
+      "face": "tired",
+      "framing": "face",
+      "props": [
+        "alarm"
+      ],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 2.37,
+      "shot": "cold-3am",
+      "bg": "bedroom@night",
+      "cam": "wide",
+      "pose": "sleep",
+      "face": "tired",
+      "framing": "face",
+      "props": [
+        "alarm"
+      ],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 3.2,
+      "shot": "cold-zombie",
+      "bg": "office",
+      "cam": "wide",
+      "pose": "yawn",
+      "face": "yawning",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 3.27,
+      "shot": "cold-zombie",
+      "bg": "office",
+      "cam": "wide",
+      "pose": "yawn",
+      "face": "yawning",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 3.97,
+      "shot": "cold-zombie",
+      "bg": "office",
+      "cam": "wide",
+      "pose": "facepalm",
+      "face": "sad",
+      "framing": "waist",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 4.6,
+      "shot": "cold-hacks",
+      "bg": "pattern_rays",
+      "cam": "wide",
+      "pose": "hold_right",
+      "face": "excited",
+      "framing": "full",
+      "props": [],
+      "held": [
+        "pillow"
+      ],
+      "layout": null
+    },
+    {
+      "t": 5.13,
+      "shot": "cold-hacks",
+      "bg": "pattern_rays",
+      "cam": "wide",
+      "pose": "hold_right",
+      "face": "excited",
+      "framing": "full",
+      "props": [
+        "eye_mask__b"
+      ],
+      "held": [
+        "pillow"
+      ],
+      "layout": null
+    },
+    {
+      "t": 5.47,
+      "shot": "cold-hacks",
+      "bg": "pattern_rays",
+      "cam": "wide",
+      "pose": "hold_right",
+      "face": "excited",
+      "framing": "full",
+      "props": [
+        "eye_mask__b",
+        "energy_drink"
+      ],
+      "held": [
+        "pillow"
+      ],
+      "layout": null
+    },
+    {
+      "t": 5.77,
+      "shot": "cold-hacks",
+      "bg": "pattern_rays",
+      "cam": "wide",
+      "pose": "hold_right",
+      "face": "excited",
+      "framing": "full",
+      "props": [
+        "eye_mask__b",
+        "energy_drink",
+        "candle"
+      ],
+      "held": [
+        "pillow"
+      ],
+      "layout": null
+    },
+    {
+      "t": 6.07,
+      "shot": "cold-hacks",
+      "bg": "pattern_rays",
+      "cam": "wide",
+      "pose": "shrug",
+      "face": "confused",
+      "framing": "full",
+      "props": [
+        "eye_mask__b",
+        "energy_drink",
+        "candle"
+      ],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 6.8,
+      "shot": "cold-work",
+      "bg": "park",
+      "cam": "wide",
+      "pose": "cheer",
+      "face": "laugh",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 7.07,
+      "shot": "cold-work",
+      "bg": "park",
+      "cam": "wide",
+      "pose": "cheer",
+      "face": "laugh",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 7.27,
+      "shot": "cold-work",
+      "bg": "park",
+      "cam": "wide",
+      "pose": "cheer",
+      "face": "excited",
+      "framing": "waist",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 8.2,
+      "shot": "cold-backfire",
+      "bg": "living_room@night",
+      "cam": "wide",
+      "pose": "hold_right",
+      "face": "happy",
+      "framing": "full",
+      "props": [],
+      "held": [
+        "energy_drink"
+      ],
+      "layout": null
+    },
+    {
+      "t": 8.6,
+      "shot": "cold-backfire",
+      "bg": "living_room@night",
+      "cam": "wide",
+      "pose": "fall",
+      "face": "shocked",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 12.2,
+      "shot": "nap-what",
+      "bg": "stage:grey",
+      "cam": "wide",
+      "pose": "present",
+      "face": "happy",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "clock:clock"
+    },
+    {
+      "t": 12.63,
+      "shot": "nap-what",
+      "bg": "stage:grey",
+      "cam": "wide",
+      "pose": "point_left",
+      "face": "happy",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "clock:clock"
+    },
+    {
+      "t": 13.37,
+      "shot": "nap-what",
+      "bg": "stage:grey",
+      "cam": "wide",
+      "pose": "point_left",
+      "face": "happy",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "clock:clock"
+    },
+    {
+      "t": 14.33,
+      "shot": "nap-what",
+      "bg": "stage:grey",
+      "cam": "wide",
+      "pose": "point_left",
+      "face": "smug",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "clock:clock"
+    },
+    {
+      "t": 15.23,
+      "shot": "nap-length",
+      "bg": "classroom",
+      "cam": "wide",
+      "pose": "point_left",
+      "face": "happy",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "timeline:line"
+    },
+    {
+      "t": 15.6,
+      "shot": "nap-length",
+      "bg": "classroom",
+      "cam": "wide",
+      "pose": "point_left",
+      "face": "happy",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "timeline:line"
+    },
+    {
+      "t": 16.53,
+      "shot": "nap-length",
+      "bg": "classroom",
+      "cam": "wide",
+      "pose": "thumbs_up",
+      "face": "laugh",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "timeline:line"
+    },
+    {
+      "t": 17.77,
+      "shot": "nap-length",
+      "bg": "classroom",
+      "cam": "wide",
+      "pose": "facepalm",
+      "face": "worried",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "timeline:line"
+    },
+    {
+      "t": 19.47,
+      "shot": "nap-nasa",
+      "bg": "pattern_dots",
+      "cam": "wide",
+      "pose": null,
+      "face": null,
+      "framing": null,
+      "props": [],
+      "held": [],
+      "layout": "compare:split"
+    },
+    {
+      "t": 19.7,
+      "shot": "nap-nasa",
+      "bg": "pattern_dots",
+      "cam": "wide",
+      "pose": null,
+      "face": null,
+      "framing": null,
+      "props": [],
+      "held": [],
+      "layout": "compare:split"
+    },
+    {
+      "t": 20.93,
+      "shot": "nap-nasa",
+      "bg": "pattern_dots",
+      "cam": "wide",
+      "pose": null,
+      "face": null,
+      "framing": null,
+      "props": [],
+      "held": [],
+      "layout": "compare:split"
+    },
+    {
+      "t": 21.43,
+      "shot": "nap-nasa",
+      "bg": "pattern_dots",
+      "cam": "wide",
+      "pose": null,
+      "face": null,
+      "framing": null,
+      "props": [],
+      "held": [],
+      "layout": "compare:split"
+    },
+    {
+      "t": 22.83,
+      "shot": "nap-nasa",
+      "bg": "pattern_dots",
+      "cam": "wide",
+      "pose": null,
+      "face": null,
+      "framing": null,
+      "props": [],
+      "held": [],
+      "layout": "compare:split"
+    },
+    {
+      "t": 23.8,
+      "shot": "nap-nasa",
+      "bg": "pattern_dots",
+      "cam": "wide",
+      "pose": null,
+      "face": null,
+      "framing": null,
+      "props": [],
+      "held": [],
+      "layout": "compare:split"
+    },
+    {
+      "t": 24.73,
+      "shot": "nap-nasa",
+      "bg": "pattern_dots",
+      "cam": "wide",
+      "pose": null,
+      "face": null,
+      "framing": null,
+      "props": [],
+      "held": [],
+      "layout": "compare:split"
+    },
+    {
+      "t": 25.3,
+      "shot": "nap-deep",
+      "bg": "cafe",
+      "cam": "wide",
+      "pose": "sit_chair",
+      "face": "tired",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "meter:bar"
+    },
+    {
+      "t": 26.33,
+      "shot": "nap-deep",
+      "bg": "cafe",
+      "cam": "wide",
+      "pose": "sit_chair",
+      "face": "tired",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "meter:bar"
+    },
+    {
+      "t": 27.63,
+      "shot": "nap-deep",
+      "bg": "cafe",
+      "cam": "wide",
+      "pose": "sit_chair",
+      "face": "sleeping",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "meter:bar"
+    },
+    {
+      "t": 28.13,
+      "shot": "nap-deep",
+      "bg": "cafe",
+      "cam": "wide",
+      "pose": "sit_chair",
+      "face": "sleeping",
+      "framing": "face",
+      "props": [],
+      "held": [],
+      "layout": "meter:bar"
+    },
+    {
+      "t": 29.03,
+      "shot": "nap-inertia",
+      "bg": "cafe",
+      "cam": "medium",
+      "pose": "sit_chair",
+      "face": "sleeping",
+      "framing": "waist",
+      "props": [],
+      "held": [
+        "alarm"
+      ],
+      "layout": null
+    },
+    {
+      "t": 29.1,
+      "shot": "nap-inertia",
+      "bg": "cafe",
+      "cam": "medium",
+      "pose": "sit_chair",
+      "face": "sleeping",
+      "framing": "waist",
+      "props": [],
+      "held": [
+        "alarm"
+      ],
+      "layout": null
+    },
+    {
+      "t": 30.3,
+      "shot": "nap-inertia",
+      "bg": "cafe",
+      "cam": "medium",
+      "pose": "hands_on_head",
+      "face": "dizzy",
+      "framing": "waist",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 32.73,
+      "shot": "nap-inertia",
+      "bg": "cafe",
+      "cam": "medium",
+      "pose": "hands_on_head",
+      "face": "dizzy",
+      "framing": "waist",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 33.73,
+      "shot": "nap-alarm",
+      "bg": "gym",
+      "cam": "wide",
+      "pose": "hold_right",
+      "face": "smug",
+      "framing": "full",
+      "props": [],
+      "held": [
+        "alarm"
+      ],
+      "layout": null
+    },
+    {
+      "t": 34.23,
+      "shot": "nap-alarm",
+      "bg": "gym",
+      "cam": "wide",
+      "pose": "hold_right",
+      "face": "smug",
+      "framing": "full",
+      "props": [],
+      "held": [
+        "alarm"
+      ],
+      "layout": null
+    },
+    {
+      "t": 35.2,
+      "shot": "nap-alarm",
+      "bg": "gym",
+      "cam": "wide",
+      "pose": "thumbs_up",
+      "face": "happy",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 36.5,
+      "shot": "night-what",
+      "bg": "street@night",
+      "cam": "wide",
+      "pose": "walk",
+      "face": "tired",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 36.6,
+      "shot": "night-what",
+      "bg": "street@night",
+      "cam": "wide",
+      "pose": "walk",
+      "face": "tired",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 37.53,
+      "shot": "night-what",
+      "bg": "street@night",
+      "cam": "wide",
+      "pose": "walk",
+      "face": "tired",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 38.37,
+      "shot": "night-what",
+      "bg": "street@night",
+      "cam": "wide",
+      "pose": "walk",
+      "face": "tired",
+      "framing": "full",
+      "props": [
+        "owl"
+      ],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 39.33,
+      "shot": "night-adenosine",
+      "bg": "lab",
+      "cam": "wide",
+      "pose": "point_right",
+      "face": "worried",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "cutaway:particles"
+    },
+    {
+      "t": 39.67,
+      "shot": "night-adenosine",
+      "bg": "lab",
+      "cam": "wide",
+      "pose": "point_right",
+      "face": "worried",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "cutaway:particles"
+    },
+    {
+      "t": 41.23,
+      "shot": "night-adenosine",
+      "bg": "lab",
+      "cam": "wide",
+      "pose": "point_right",
+      "face": "worried",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "cutaway:particles"
+    },
+    {
+      "t": 42.9,
+      "shot": "night-adenosine",
+      "bg": "lab",
+      "cam": "wide",
+      "pose": "point_right",
+      "face": "scared",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "cutaway:particles"
+    },
+    {
+      "t": 43.47,
+      "shot": "night-battery",
+      "bg": "kitchen@night",
+      "cam": "wide",
+      "pose": "drink",
+      "face": "worried",
+      "framing": "full",
+      "props": [],
+      "held": [
+        "energy_drink"
+      ],
+      "layout": "meter:battery"
+    },
+    {
+      "t": 44.17,
+      "shot": "night-battery",
+      "bg": "kitchen@night",
+      "cam": "wide",
+      "pose": "drink",
+      "face": "worried",
+      "framing": "full",
+      "props": [],
+      "held": [
+        "energy_drink"
+      ],
+      "layout": "meter:battery"
+    },
+    {
+      "t": 44.93,
+      "shot": "night-battery",
+      "bg": "kitchen@night",
+      "cam": "wide",
+      "pose": "yawn",
+      "face": "yawning",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "meter:battery"
+    },
+    {
+      "t": 45.63,
+      "shot": "night-battery",
+      "bg": "kitchen@night",
+      "cam": "wide",
+      "pose": "sit_chair",
+      "face": "tired",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "meter:battery"
+    },
+    {
+      "t": 46.23,
+      "shot": "night-battery",
+      "bg": "kitchen@night",
+      "cam": "wide",
+      "pose": "sit_chair",
+      "face": "sleeping",
+      "framing": "face",
+      "props": [],
+      "held": [],
+      "layout": "meter:battery"
+    },
+    {
+      "t": 46.63,
+      "shot": "night-drunk",
+      "bg": "bar",
+      "cam": "wide",
+      "pose": "sweat_wipe",
+      "face": "tired",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "compare:scale"
+    },
+    {
+      "t": 47.97,
+      "shot": "night-drunk",
+      "bg": "bar",
+      "cam": "wide",
+      "pose": "sweat_wipe",
+      "face": "dizzy",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "compare:scale"
+    },
+    {
+      "t": 49.03,
+      "shot": "night-drunk",
+      "bg": "bar",
+      "cam": "wide",
+      "pose": "sweat_wipe",
+      "face": "dizzy",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "compare:scale"
+    },
+    {
+      "t": 51.4,
+      "shot": "night-drunk",
+      "bg": "bar",
+      "cam": "wide",
+      "pose": "hands_on_head",
+      "face": "shocked",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": "compare:scale"
+    },
+    {
+      "t": 52.47,
+      "shot": "night-crowd",
+      "bg": "stage:pavement",
+      "cam": "wide",
+      "pose": "point_right",
+      "face": "tired",
+      "framing": "full",
+      "props": [
+        "moon"
+      ],
+      "held": [],
+      "layout": "crowd:grid"
+    },
+    {
+      "t": 53.3,
+      "shot": "night-crowd",
+      "bg": "stage:pavement",
+      "cam": "wide",
+      "pose": "point_right",
+      "face": "tired",
+      "framing": "full",
+      "props": [
+        "moon"
+      ],
+      "held": [],
+      "layout": "crowd:grid"
+    },
+    {
+      "t": 55.43,
+      "shot": "night-crowd",
+      "bg": "stage:pavement",
+      "cam": "wide",
+      "pose": "point_right",
+      "face": "tired",
+      "framing": "full",
+      "props": [
+        "moon"
+      ],
+      "held": [],
+      "layout": "crowd:grid"
+    },
+    {
+      "t": 56.4,
+      "shot": "night-crowd",
+      "bg": "stage:pavement",
+      "cam": "wide",
+      "pose": "yawn",
+      "face": "yawning",
+      "framing": "full",
+      "props": [
+        "moon"
+      ],
+      "held": [],
+      "layout": "crowd:grid"
+    },
+    {
+      "t": 56.8,
+      "shot": "night-bed",
+      "bg": "bathroom",
+      "cam": "wide",
+      "pose": "arms_crossed",
+      "face": "smug",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": null
+    },
+    {
+      "t": 58.57,
+      "shot": "night-bed",
+      "bg": "bathroom",
+      "cam": "wide",
+      "pose": "eat",
+      "face": "happy",
+      "framing": "full",
+      "props": [],
+      "held": [
+        "toothbrush"
+      ],
+      "layout": null
+    },
+    {
+      "t": 59.7,
+      "shot": "night-bed",
+      "bg": "bathroom",
+      "cam": "wide",
+      "pose": "sleep",
+      "face": "sleeping",
+      "framing": "full",
+      "props": [],
+      "held": [],
+      "layout": null
+    }
+  ],
+  "summary": {
+    "backgrounds": {
+      "bedroom@night": 4,
+      "office": 3,
+      "pattern_rays": 5,
+      "park": 3,
+      "living_room@night": 2,
+      "stage:grey": 4,
+      "classroom": 4,
+      "pattern_dots": 7,
+      "cafe": 8,
+      "gym": 3,
+      "street@night": 4,
+      "lab": 4,
+      "kitchen@night": 5,
+      "bar": 4,
+      "stage:pavement": 4,
+      "bathroom": 3
+    },
+    "poses": {
+      "sleep": 5,
+      "yawn": 4,
+      "facepalm": 2,
+      "hold_right": 7,
+      "shrug": 1,
+      "cheer": 3,
+      "fall": 1,
+      "present": 1,
+      "point_left": 5,
+      "thumbs_up": 2,
+      "sit_chair": 8,
+      "hands_on_head": 3,
+      "walk": 4,
+      "point_right": 7,
+      "drink": 2,
+      "sweat_wipe": 3,
+      "arms_crossed": 1,
+      "eat": 1
+    },
+    "faces": {
+      "worried": 8,
+      "tired": 13,
+      "yawning": 4,
+      "sad": 1,
+      "excited": 5,
+      "confused": 1,
+      "laugh": 3,
+      "happy": 8,
+      "shocked": 2,
+      "smug": 4,
+      "sleeping": 6,
+      "dizzy": 4,
+      "scared": 1
+    },
+    "layouts": {
+      "clock:clock": 4,
+      "timeline:line": 4,
+      "compare:split": 7,
+      "meter:bar": 4,
+      "cutaway:particles": 4,
+      "meter:battery": 5,
+      "compare:scale": 4,
+      "crowd:grid": 4
+    }
+  }
+}

@@ -196,3 +196,29 @@ cutaway) and narration text. TTS writes durations and per-word timings back into
 8. Restart from scratch or refactor in place? §6 lists what carries over either way.
 9. Where do renders, review reports and evidence live (artifact storage), so lessons stay verifiable?
 10. Remotion licensing for the organisation (§7.9).
+
+## 10. Decisions (goal-setting session, 2026-12-08)
+
+All **Decided** 2026-12-08 by the owner. They answer §2 and §9.
+
+| # | Topic | Decision |
+|---|---|---|
+| 1 | Business goal (§2.1) | **Growth first**, monetise later. |
+| 2 | Length (§2.3, §9.6) | **8–20 min** short-list videos. |
+| 3 | Cadence (§2.3) | **1 video per week**. |
+| 4 | Human gates (§9.5) | **Topic pick only**. Script, storyboard, render and packaging run without the owner. |
+| 5 | Run style | **One command per video** (e.g. `/make-video <topic>`): research → owner picks a topic → finished mp4 plus package, then a short summary. |
+| 6 | Look (§2.6, §9.3) | **Keep Nib and the procedural flat-SVG look**; rework it for quality, don't replace it. |
+| 7 | Voice (§9.4) | **Kokoro `am_liam` @ 1.0** (unchanged). |
+| 8 | Budget (§2.5, §9.2) | **$0** for APIs and services (unchanged). |
+| 9 | Code plan (§9.8) | **Port `first-cut` to `main`, then clean up step by step** (repo-relative paths first, tests for QA rules next). This supersedes the "don't merge it back" note in AGENTS.md: port in bulk, not file by file. |
+| 10 | Niche (§2.8) | All four: **body & psychology, dark history / death, taxonomies of systems, nature & science**. |
+| 11 | Titles | **Vary per topic** ("Every Type of X Explained", "Every X Explained", "How Every X Died", "The X Iceberg"...). |
+| 12 | Repeats (§3, §9.7) | **Loose**: only avoid back-to-back repeats of a background. Replaces Rule 5's per-video background rule; the pose+background+framing and diagram-layout rules stay. |
+| 13 | Policy (§2.4) | **Auto-varied structure**: the pipeline varies chapter structure, music, rooms and diagrams per video. The owner accepts the remaining YPP risk while growth comes first. Re-check after 2027-02-01. |
+| 14 | Upload | **Manual**. The pipeline outputs the mp4, thumbnail, title options, description with chapters, and a `.srt` caption file. |
+| 15 | Success metrics (§2.7) | **Views / subscribers** and **low effort per video** (owner hours and Claude tokens). |
+| 16 | Reviews | **Automatic code checks plus one agent review** (a script fact-check, with a downscaled contact sheet of the render). The 7 reviewer agents of `first-cut` are retired. |
+| 17 | Models | **Sonnet by default** (`.claude/settings.json`); **Opus only for topic research and script writing** (via that stage's subagent `model:` field). |
+| 18 | Remotion licence (§9.10) | Owner org has **≤ 3 people**: the free licence applies. |
+| 19 | First video | **Fresh topic research** across the four niches, not the 2026-12-08 shortlist. |

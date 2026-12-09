@@ -1,5 +1,7 @@
 # Reviewer rubrics
 
+> **2026-12-08 (DESIGN.md §10 #16):** the reviewer agents named below are retired except the fact-checker. Each stage skill now applies its rubric as a self-check, plus the automatic `qa`/`measure` checks. The rubrics themselves still apply.
+
 Each reviewer agent in `.claude/agents/` judges one stage against one rubric here. A reviewer never judges work it made. The skill that runs the stage spawns the reviewer and acts on the verdict.
 
 | Rubric | Agent | Stage (skill) | Pass rule |

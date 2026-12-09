@@ -1,0 +1,4 @@
+{
+  "_comment": "Every video we have published or have in production, so find-ideas never repeats a topic or targets the same keyword twice (ideas.md §3: our own videos would compete). The package skill adds an entry with status 'made'; the owner sets 'published', the date and the URL after upload. Test videos have status 'test' and do not block topics.",
+  "videos": []
+}

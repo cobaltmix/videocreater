@@ -1,0 +1,17 @@
+{
+  "model": "sonnet",
+  "permissions": {
+    "deny": [
+      "Read(./node_modules/**)",
+      "Read(./.venv/**)",
+      "Read(./models/**)",
+      "Read(./package-lock.json)",
+      "Read(./pnpm-lock.yaml)",
+      "Read(./uv.lock)",
+      "Read(./out/**/*.mp4)",
+      "Read(./out/**/*.wav)",
+      "Read(./assets/audio/**)",
+      "Read(./docs/style-bible-assets/data/**)"
+    ]
+  }
+}

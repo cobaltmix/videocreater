@@ -1,0 +1,326 @@
+{
+  "$schema": "../video.schema.json",
+  "id": "fit-24",
+  "title": "Grid fit test 24",
+  "thumbnail": {
+    "headline": "Every hot drink explained",
+    "red": [
+      "hot",
+      "drink"
+    ]
+  },
+  "chapters": [
+    {
+      "id": "c1-coffee",
+      "title": "coffee",
+      "icon": "coffee",
+      "color": "#FEEE95",
+      "scenes": [
+        {
+          "id": "s1",
+          "type": "text_card",
+          "text": "coffee"
+        }
+      ]
+    },
+    {
+      "id": "c2-tea",
+      "title": "tea",
+      "icon": "tea",
+      "color": "#141414",
+      "scenes": [
+        {
+          "id": "s2",
+          "type": "text_card",
+          "text": "tea"
+        }
+      ]
+    },
+    {
+      "id": "c3-teapot",
+      "title": "teapot",
+      "icon": "teapot",
+      "color": "#E0AAEE",
+      "scenes": [
+        {
+          "id": "s3",
+          "type": "text_card",
+          "text": "teapot"
+        }
+      ]
+    },
+    {
+      "id": "c4-cup",
+      "title": "cup",
+      "icon": "cup",
+      "color": "#B2B2B2",
+      "scenes": [
+        {
+          "id": "s4",
+          "type": "text_card",
+          "text": "cup"
+        }
+      ]
+    },
+    {
+      "id": "c5-milk",
+      "title": "milk",
+      "icon": "milk",
+      "color": "#6C431D",
+      "scenes": [
+        {
+          "id": "s5",
+          "type": "text_card",
+          "text": "milk"
+        }
+      ]
+    },
+    {
+      "id": "c6-water",
+      "title": "water",
+      "icon": "water",
+      "color": "#013672",
+      "scenes": [
+        {
+          "id": "s6",
+          "type": "text_card",
+          "text": "water"
+        }
+      ]
+    },
+    {
+      "id": "c7-ice",
+      "title": "ice",
+      "icon": "ice",
+      "color": "#353433",
+      "scenes": [
+        {
+          "id": "s7",
+          "type": "text_card",
+          "text": "ice"
+        }
+      ]
+    },
+    {
+      "id": "c8-bean",
+      "title": "bean",
+      "icon": "bean",
+      "color": "#FF007D",
+      "scenes": [
+        {
+          "id": "s8",
+          "type": "text_card",
+          "text": "bean"
+        }
+      ]
+    },
+    {
+      "id": "c9-leaf",
+      "title": "leaf",
+      "icon": "leaf",
+      "color": "#FF6320",
+      "scenes": [
+        {
+          "id": "s9",
+          "type": "text_card",
+          "text": "leaf"
+        }
+      ]
+    },
+    {
+      "id": "c10-herb",
+      "title": "herb",
+      "icon": "herb",
+      "color": "#DEC594",
+      "scenes": [
+        {
+          "id": "s10",
+          "type": "text_card",
+          "text": "herb"
+        }
+      ]
+    },
+    {
+      "id": "c11-sugar",
+      "title": "sugar",
+      "icon": "sugar",
+      "color": "#04F7FF",
+      "scenes": [
+        {
+          "id": "s11",
+          "type": "text_card",
+          "text": "sugar"
+        }
+      ]
+    },
+    {
+      "id": "c12-cookie",
+      "title": "cookie",
+      "icon": "cookie",
+      "color": "#CBFD93",
+      "scenes": [
+        {
+          "id": "s12",
+          "type": "text_card",
+          "text": "cookie"
+        }
+      ]
+    },
+    {
+      "id": "c13-croissant",
+      "title": "croissant",
+      "icon": "croissant",
+      "color": "#570000",
+      "scenes": [
+        {
+          "id": "s13",
+          "type": "text_card",
+          "text": "croissant"
+        }
+      ]
+    },
+    {
+      "id": "c14-lemon",
+      "title": "lemon",
+      "icon": "lemon",
+      "color": "#3FAE6A",
+      "scenes": [
+        {
+          "id": "s14",
+          "type": "text_card",
+          "text": "lemon"
+        }
+      ]
+    },
+    {
+      "id": "c15-honey",
+      "title": "honey",
+      "icon": "honey",
+      "color": "#2F6FDE",
+      "scenes": [
+        {
+          "id": "s15",
+          "type": "text_card",
+          "text": "honey"
+        }
+      ]
+    },
+    {
+      "id": "c16-brain",
+      "title": "brain",
+      "icon": "brain",
+      "color": "#F2A900",
+      "scenes": [
+        {
+          "id": "s16",
+          "type": "text_card",
+          "text": "brain"
+        }
+      ]
+    },
+    {
+      "id": "c17-heart",
+      "title": "heart",
+      "icon": "heart",
+      "color": "#FEEE95",
+      "scenes": [
+        {
+          "id": "s17",
+          "type": "text_card",
+          "text": "heart"
+        }
+      ]
+    },
+    {
+      "id": "c18-lungs",
+      "title": "lungs",
+      "icon": "lungs",
+      "color": "#141414",
+      "scenes": [
+        {
+          "id": "s18",
+          "type": "text_card",
+          "text": "lungs"
+        }
+      ]
+    },
+    {
+      "id": "c19-bone",
+      "title": "bone",
+      "icon": "bone",
+      "color": "#E0AAEE",
+      "scenes": [
+        {
+          "id": "s19",
+          "type": "text_card",
+          "text": "bone"
+        }
+      ]
+    },
+    {
+      "id": "c20-tooth",
+      "title": "tooth",
+      "icon": "tooth",
+      "color": "#B2B2B2",
+      "scenes": [
+        {
+          "id": "s20",
+          "type": "text_card",
+          "text": "tooth"
+        }
+      ]
+    },
+    {
+      "id": "c21-eye",
+      "title": "eye",
+      "icon": "eye",
+      "color": "#6C431D",
+      "scenes": [
+        {
+          "id": "s21",
+          "type": "text_card",
+          "text": "eye"
+        }
+      ]
+    },
+    {
+      "id": "c22-dna",
+      "title": "dna",
+      "icon": "dna",
+      "color": "#013672",
+      "scenes": [
+        {
+          "id": "s22",
+          "type": "text_card",
+          "text": "dna"
+        }
+      ]
+    },
+    {
+      "id": "c23-microscope",
+      "title": "microscope",
+      "icon": "microscope",
+      "color": "#353433",
+      "scenes": [
+        {
+          "id": "s23",
+          "type": "text_card",
+          "text": "microscope"
+        }
+      ]
+    },
+    {
+      "id": "c24-pill",
+      "title": "pill",
+      "icon": "pill",
+      "color": "#FF007D",
+      "scenes": [
+        {
+          "id": "s24",
+          "type": "text_card",
+          "text": "pill"
+        }
+      ]
+    }
+  ]
+}
