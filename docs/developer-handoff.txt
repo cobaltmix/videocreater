@@ -1,0 +1,42 @@
+Prepare your local videocreater checkout
+
+Open the videocreater folder in your coding agent. Give the agent this file
+and ask it to carry out the instructions below.
+
+Instructions for the agent
+
+1. Run these checks in the user's checkout. Confirm that origin points to
+   the GitHub repository cobaltmix/videocreater before proceeding. If you
+   can't confirm the checkout or remote, ask the user where to find it.
+
+   git rev-parse --show-toplevel
+   git remote get-url origin
+   git status --short
+
+2. Run the following commands in order, stopping if any fails. The user
+   authorizes replacing the local main and first-cut branches with the
+   remote copies. This discards tracked edits and removes any local-only
+   commits from those two branches. Untracked files that would be in the
+   way of the checkout may also be overwritten.
+
+   git fetch origin +refs/heads/first-cut:refs/remotes/origin/first-cut +refs/heads/main:refs/remotes/origin/main
+   git switch --discard-changes -C first-cut origin/first-cut
+   git switch --discard-changes -C main origin/main
+
+3. Verify the result. Both rev-list commands should print two zeros and
+   the current branch should be main.
+
+   git rev-list --left-right --count main...origin/main
+   git rev-list --left-right --count first-cut...origin/first-cut
+   git branch --show-current
+   git status --short
+
+4. Show the user the exact commands you ran and explain the outcome in
+   plain language. Mention any errors or files still listed by Git. After
+   successful verification, tell the user to start a goal-setting session
+   with their agent using this prompt.
+
+   Read docs/DESIGN.md and run a goal-setting session with me. Start with
+   the questions in section 2, then use section 9 for the architecture
+   discussion. Record agreed architecture decisions in docs/DESIGN.md,
+   marked Decided and dated.
